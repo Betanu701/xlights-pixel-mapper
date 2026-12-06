@@ -1,0 +1,697 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<text x="70" y="36" fill="#f8fafc" font-family="monospace" font-size="18" font-weight="bold">Kulp8 Port 3 — Column Right (300 Pixels, 18.2 Helical Turns) (cylinder_360)</text>
+<text x="70" y="55" fill="#94a3b8" font-family="monospace" font-size="12">Pixels: 300 | Observed: 136 | Interpolated: 164 | Grid: 36x55</text>
+<line x1="70.0" y1="70" x2="70.0" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="94.9" y1="70" x2="94.9" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="119.7" y1="70" x2="119.7" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="144.6" y1="70" x2="144.6" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="169.4" y1="70" x2="169.4" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="194.3" y1="70" x2="194.3" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="219.1" y1="70" x2="219.1" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="244.0" y1="70" x2="244.0" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="268.9" y1="70" x2="268.9" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="293.7" y1="70" x2="293.7" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="318.6" y1="70" x2="318.6" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="343.4" y1="70" x2="343.4" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="368.3" y1="70" x2="368.3" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="393.1" y1="70" x2="393.1" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="418.0" y1="70" x2="418.0" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="442.9" y1="70" x2="442.9" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="467.7" y1="70" x2="467.7" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="492.6" y1="70" x2="492.6" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="517.4" y1="70" x2="517.4" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="542.3" y1="70" x2="542.3" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="567.1" y1="70" x2="567.1" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="592.0" y1="70" x2="592.0" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="616.9" y1="70" x2="616.9" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="641.7" y1="70" x2="641.7" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="666.6" y1="70" x2="666.6" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="691.4" y1="70" x2="691.4" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="716.3" y1="70" x2="716.3" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="741.1" y1="70" x2="741.1" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="766.0" y1="70" x2="766.0" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="790.9" y1="70" x2="790.9" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="815.7" y1="70" x2="815.7" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="840.6" y1="70" x2="840.6" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="865.4" y1="70" x2="865.4" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="890.3" y1="70" x2="890.3" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="915.1" y1="70" x2="915.1" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="940.0" y1="70" x2="940.0" y2="580" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="70.0" x2="940" y2="70.0" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="79.4" x2="940" y2="79.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="88.9" x2="940" y2="88.9" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="98.3" x2="940" y2="98.3" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="107.8" x2="940" y2="107.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="117.2" x2="940" y2="117.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="126.7" x2="940" y2="126.7" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="136.1" x2="940" y2="136.1" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="145.6" x2="940" y2="145.6" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="155.0" x2="940" y2="155.0" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="164.4" x2="940" y2="164.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="173.9" x2="940" y2="173.9" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="183.3" x2="940" y2="183.3" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="192.8" x2="940" y2="192.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="202.2" x2="940" y2="202.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="211.7" x2="940" y2="211.7" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="221.1" x2="940" y2="221.1" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="230.6" x2="940" y2="230.6" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="240.0" x2="940" y2="240.0" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="249.4" x2="940" y2="249.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="258.9" x2="940" y2="258.9" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="268.3" x2="940" y2="268.3" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="277.8" x2="940" y2="277.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="287.2" x2="940" y2="287.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="296.7" x2="940" y2="296.7" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="306.1" x2="940" y2="306.1" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="315.6" x2="940" y2="315.6" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="325.0" x2="940" y2="325.0" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="334.4" x2="940" y2="334.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="343.9" x2="940" y2="343.9" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="353.3" x2="940" y2="353.3" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="362.8" x2="940" y2="362.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="372.2" x2="940" y2="372.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="381.7" x2="940" y2="381.7" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="391.1" x2="940" y2="391.1" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="400.6" x2="940" y2="400.6" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="410.0" x2="940" y2="410.0" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="419.4" x2="940" y2="419.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="428.9" x2="940" y2="428.9" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="438.3" x2="940" y2="438.3" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="447.8" x2="940" y2="447.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="457.2" x2="940" y2="457.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="466.7" x2="940" y2="466.7" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="476.1" x2="940" y2="476.1" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="485.6" x2="940" y2="485.6" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="495.0" x2="940" y2="495.0" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="504.4" x2="940" y2="504.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="513.9" x2="940" y2="513.9" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="523.3" x2="940" y2="523.3" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="532.8" x2="940" y2="532.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="542.2" x2="940" y2="542.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="551.7" x2="940" y2="551.7" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="561.1" x2="940" y2="561.1" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="570.6" x2="940" y2="570.6" stroke="#1e293b" stroke-width="1"/>
+<line x1="70" y1="580.0" x2="940" y2="580.0" stroke="#1e293b" stroke-width="1"/>
+<polyline fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2" points="567.1,580.0 616.9,580.0 641.7,570.6 691.4,570.6 741.1,561.1 766.0,561.1 815.7,551.7 840.6,551.7 890.3,542.2 915.1,542.2 70.0,532.8 119.7,523.3 169.4,513.9 194.3,513.9 219.1,513.9 194.3,504.4 268.9,504.4 368.3,513.9 442.9,513.9 542.3,513.9 616.9,513.9 716.3,513.9 790.9,513.9 815.7,523.3 840.6,513.9 890.3,513.9 940.0,504.4 70.0,504.4 119.7,495.0 169.4,485.6 194.3,485.6 268.9,485.6 318.6,485.6 393.1,485.6 467.7,485.6 517.4,485.6 592.0,495.0 666.6,495.0 741.1,495.0 790.9,495.0 815.7,495.0 840.6,495.0 865.4,485.6 915.1,476.1 70.0,476.1 119.7,466.7 169.4,466.7 194.3,457.2 244.0,457.2 318.6,457.2 393.1,457.2 442.9,457.2 517.4,466.7 592.0,466.7 666.6,466.7 741.1,466.7 790.9,466.7 815.7,466.7 865.4,457.2 890.3,457.2 940.0,457.2 94.9,447.8 144.6,447.8 169.4,438.3 194.3,438.3 219.1,438.3 293.7,438.3 368.3,438.3 442.9,438.3 517.4,438.3 592.0,438.3 666.6,438.3 741.1,438.3 815.7,438.3 815.7,428.9 840.6,438.3 915.1,428.9 70.0,428.9 119.7,419.4 169.4,419.4 194.3,419.4 219.1,410.0 293.7,410.0 368.3,410.0 418.0,410.0 492.6,410.0 567.1,419.4 641.7,419.4 691.4,419.4 766.0,419.4 840.6,419.4 840.6,419.4 840.6,410.0 940.0,410.0 70.0,410.0 119.7,400.6 169.4,400.6 194.3,391.1 268.9,391.1 343.4,391.1 418.0,400.6 492.6,400.6 567.1,400.6 641.7,400.6 716.3,400.6 790.9,400.6 815.7,391.1 815.7,381.7 840.6,391.1 915.1,391.1 70.0,381.7 119.7,381.7 144.6,362.8 169.4,372.2 194.3,372.2 244.0,372.2 318.6,372.2 393.1,372.2 467.7,372.2 517.4,372.2 592.0,372.2 666.6,372.2 741.1,372.2 815.7,372.2 840.6,372.2 865.4,362.8 915.1,362.8 70.0,353.3 119.7,353.3 169.4,353.3 194.3,353.3 244.0,353.3 318.6,353.3 393.1,353.3 467.7,353.3 542.3,353.3 592.0,353.3 666.6,353.3 741.1,353.3 815.7,353.3 815.7,343.9 840.6,343.9 890.3,343.9 940.0,334.4 94.9,334.4 144.6,334.4 169.4,325.0 219.1,325.0 293.7,325.0 343.4,325.0 393.1,325.0 467.7,325.0 517.4,325.0 592.0,325.0 641.7,325.0 716.3,325.0 766.0,325.0 815.7,315.6 840.6,325.0 915.1,325.0 940.0,315.6 70.0,315.6 169.4,306.1 194.3,306.1 219.1,296.7 268.9,296.7 343.4,296.7 393.1,296.7 467.7,296.7 517.4,296.7 592.0,306.1 641.7,306.1 716.3,306.1 766.0,306.1 840.6,306.1 865.4,296.7 915.1,296.7 70.0,287.2 119.7,287.2 169.4,277.8 194.3,277.8 219.1,287.2 268.9,277.8 343.4,277.8 393.1,277.8 442.9,277.8 517.4,277.8 567.1,277.8 641.7,277.8 691.4,277.8 766.0,277.8 815.7,277.8 865.4,277.8 915.1,268.3 70.0,258.9 144.6,258.9 169.4,249.4 194.3,249.4 244.0,258.9 368.3,249.4 492.6,240.0 616.9,240.0 741.1,230.6 840.6,211.7 865.4,230.6 840.6,240.0 840.6,249.4 865.4,249.4 915.1,240.0 70.0,240.0 119.7,230.6 169.4,230.6 194.3,221.1 244.0,221.1 268.9,230.6 343.4,230.6 393.1,230.6 467.7,230.6 542.3,230.6 616.9,230.6 691.4,230.6 716.3,221.1 815.7,230.6 840.6,221.1 865.4,221.1 940.0,211.7 70.0,202.2 119.7,202.2 169.4,202.2 169.4,183.3 194.3,192.8 268.9,202.2 318.6,202.2 393.1,202.2 467.7,202.2 542.3,202.2 592.0,202.2 666.6,202.2 741.1,202.2 815.7,202.2 840.6,192.8 865.4,192.8 915.1,183.3 70.0,183.3 119.7,173.9 169.4,173.9 194.3,164.4 219.1,164.4 293.7,164.4 368.3,164.4 442.9,164.4 517.4,164.4 567.1,164.4 641.7,164.4 716.3,164.4 790.9,164.4 815.7,164.4 815.7,155.0 840.6,145.6 890.3,145.6 940.0,145.6 94.9,136.1 144.6,136.1 244.0,126.7 244.0,145.6 318.6,145.6 393.1,145.6 442.9,145.6 517.4,145.6 592.0,145.6 666.6,145.6 716.3,145.6 766.0,136.1 790.9,145.6 840.6,136.1 840.6,126.7 890.3,117.2 940.0,107.8 94.9,98.3 119.7,107.8 144.6,117.2 194.3,126.7 293.7,126.7 368.3,126.7 467.7,126.7 567.1,126.7 666.6,126.7 766.0,117.2 790.9,107.8 815.7,107.8 840.6,98.3 865.4,88.9 915.1,79.4 70.0,79.4 119.7,70.0 144.6,70.0 169.4,79.4 194.3,79.4 244.0,79.4 268.9,79.4"/>
+<circle cx="567.1" cy="580.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 1 (theta=204.4 deg, y=-0.07, interp=True)</title></circle>
+<text x="567.1" y="583.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="616.9" cy="580.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 2 (theta=219.6 deg, y=-0.06, interp=True)</title></circle>
+<text x="616.9" y="583.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="641.7" cy="570.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 3 (theta=234.8 deg, y=-0.05, interp=True)</title></circle>
+<text x="641.7" y="574.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="691.4" cy="570.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 4 (theta=250.0 deg, y=-0.04, interp=True)</title></circle>
+<text x="691.4" y="574.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">4</text>
+<circle cx="741.1" cy="561.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 5 (theta=265.2 deg, y=-0.03, interp=True)</title></circle>
+<text x="741.1" y="564.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">5</text>
+<circle cx="766.0" cy="561.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 6 (theta=280.4 deg, y=-0.02, interp=True)</title></circle>
+<text x="766.0" y="564.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">6</text>
+<circle cx="815.7" cy="551.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 7 (theta=295.6 deg, y=-0.01, interp=True)</title></circle>
+<text x="815.7" y="555.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">7</text>
+<circle cx="840.6" cy="551.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 8 (theta=310.8 deg, y=0.00, interp=False)</title></circle>
+<text x="840.6" y="555.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">8</text>
+<circle cx="890.3" cy="542.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 9 (theta=326.0 deg, y=0.01, interp=True)</title></circle>
+<text x="890.3" y="545.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">9</text>
+<circle cx="915.1" cy="542.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 10 (theta=341.2 deg, y=0.02, interp=False)</title></circle>
+<text x="915.1" y="545.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">10</text>
+<circle cx="70.0" cy="532.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 11 (theta=359.1 deg, y=0.04, interp=True)</title></circle>
+<text x="70.0" y="536.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">11</text>
+<circle cx="119.7" cy="523.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 12 (theta=17.1 deg, y=0.05, interp=False)</title></circle>
+<text x="119.7" y="526.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">12</text>
+<circle cx="169.4" cy="513.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 13 (theta=39.6 deg, y=0.07, interp=False)</title></circle>
+<text x="169.4" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">13</text>
+<circle cx="194.3" cy="513.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 14 (theta=47.3 deg, y=0.08, interp=False)</title></circle>
+<text x="194.3" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">14</text>
+<circle cx="219.1" cy="513.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 15 (theta=58.8 deg, y=0.08, interp=False)</title></circle>
+<text x="219.1" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">15</text>
+<circle cx="194.3" cy="504.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 16 (theta=47.3 deg, y=0.08, interp=False)</title></circle>
+<text x="194.3" y="507.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">16</text>
+<circle cx="268.9" cy="504.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 17 (theta=82.2 deg, y=0.08, interp=True)</title></circle>
+<text x="268.9" y="507.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">17</text>
+<circle cx="368.3" cy="513.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 18 (theta=117.0 deg, y=0.08, interp=True)</title></circle>
+<text x="368.3" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">18</text>
+<circle cx="442.9" cy="513.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 19 (theta=151.8 deg, y=0.08, interp=True)</title></circle>
+<text x="442.9" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">19</text>
+<circle cx="542.3" cy="513.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 20 (theta=186.7 deg, y=0.07, interp=True)</title></circle>
+<text x="542.3" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">20</text>
+<circle cx="616.9" cy="513.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 21 (theta=221.5 deg, y=0.07, interp=True)</title></circle>
+<text x="616.9" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">21</text>
+<circle cx="716.3" cy="513.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 22 (theta=256.4 deg, y=0.07, interp=True)</title></circle>
+<text x="716.3" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">22</text>
+<circle cx="790.9" cy="513.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 23 (theta=291.2 deg, y=0.06, interp=False)</title></circle>
+<text x="790.9" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">23</text>
+<circle cx="815.7" cy="523.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 24 (theta=298.9 deg, y=0.06, interp=False)</title></circle>
+<text x="815.7" y="526.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">24</text>
+<circle cx="840.6" cy="513.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 25 (theta=314.3 deg, y=0.07, interp=True)</title></circle>
+<text x="840.6" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">25</text>
+<circle cx="890.3" cy="513.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 26 (theta=329.7 deg, y=0.08, interp=True)</title></circle>
+<text x="890.3" y="517.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">26</text>
+<circle cx="940.0" cy="504.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 27 (theta=345.1 deg, y=0.08, interp=True)</title></circle>
+<text x="940.0" y="507.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">27</text>
+<circle cx="70.0" cy="504.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 28 (theta=0.5 deg, y=0.09, interp=False)</title></circle>
+<text x="70.0" y="507.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">28</text>
+<circle cx="119.7" cy="495.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 29 (theta=19.2 deg, y=0.11, interp=False)</title></circle>
+<text x="119.7" y="498.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">29</text>
+<circle cx="169.4" cy="485.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 30 (theta=38.5 deg, y=0.12, interp=False)</title></circle>
+<text x="169.4" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">30</text>
+<circle cx="194.3" cy="485.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 31 (theta=49.0 deg, y=0.14, interp=False)</title></circle>
+<text x="194.3" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">31</text>
+<circle cx="268.9" cy="485.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 32 (theta=76.2 deg, y=0.13, interp=True)</title></circle>
+<text x="268.9" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">32</text>
+<circle cx="318.6" cy="485.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 33 (theta=103.4 deg, y=0.13, interp=True)</title></circle>
+<text x="318.6" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">33</text>
+<circle cx="393.1" cy="485.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 34 (theta=130.5 deg, y=0.13, interp=True)</title></circle>
+<text x="393.1" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">34</text>
+<circle cx="467.7" cy="485.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 35 (theta=157.7 deg, y=0.12, interp=True)</title></circle>
+<text x="467.7" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">35</text>
+<circle cx="517.4" cy="485.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 36 (theta=184.9 deg, y=0.12, interp=True)</title></circle>
+<text x="517.4" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">36</text>
+<circle cx="592.0" cy="495.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 37 (theta=212.0 deg, y=0.12, interp=True)</title></circle>
+<text x="592.0" y="498.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">37</text>
+<circle cx="666.6" cy="495.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 38 (theta=239.2 deg, y=0.12, interp=True)</title></circle>
+<text x="666.6" y="498.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">38</text>
+<circle cx="741.1" cy="495.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 39 (theta=266.3 deg, y=0.11, interp=True)</title></circle>
+<text x="741.1" y="498.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">39</text>
+<circle cx="790.9" cy="495.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 40 (theta=293.5 deg, y=0.11, interp=False)</title></circle>
+<text x="790.9" y="498.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">40</text>
+<circle cx="815.7" cy="495.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 41 (theta=300.8 deg, y=0.11, interp=False)</title></circle>
+<text x="815.7" y="498.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">41</text>
+<circle cx="840.6" cy="495.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 42 (theta=309.1 deg, y=0.12, interp=False)</title></circle>
+<text x="840.6" y="498.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">42</text>
+<circle cx="865.4" cy="485.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 43 (theta=323.1 deg, y=0.13, interp=True)</title></circle>
+<text x="865.4" y="489.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">43</text>
+<circle cx="915.1" cy="476.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 44 (theta=337.1 deg, y=0.15, interp=False)</title></circle>
+<text x="915.1" y="479.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">44</text>
+<circle cx="70.0" cy="476.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 45 (theta=1.5 deg, y=0.15, interp=False)</title></circle>
+<text x="70.0" y="479.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">45</text>
+<circle cx="119.7" cy="466.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 46 (theta=22.4 deg, y=0.16, interp=False)</title></circle>
+<text x="119.7" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">46</text>
+<circle cx="169.4" cy="466.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 47 (theta=36.2 deg, y=0.17, interp=True)</title></circle>
+<text x="169.4" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">47</text>
+<circle cx="194.3" cy="457.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 48 (theta=50.0 deg, y=0.19, interp=False)</title></circle>
+<text x="194.3" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">48</text>
+<circle cx="244.0" cy="457.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 49 (theta=70.1 deg, y=0.19, interp=False)</title></circle>
+<text x="244.0" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">49</text>
+<circle cx="318.6" cy="457.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 50 (theta=98.1 deg, y=0.19, interp=True)</title></circle>
+<text x="318.6" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">50</text>
+<circle cx="393.1" cy="457.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 51 (theta=126.1 deg, y=0.19, interp=True)</title></circle>
+<text x="393.1" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">51</text>
+<circle cx="442.9" cy="457.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 52 (theta=154.1 deg, y=0.18, interp=True)</title></circle>
+<text x="442.9" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">52</text>
+<circle cx="517.4" cy="466.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 53 (theta=182.2 deg, y=0.18, interp=True)</title></circle>
+<text x="517.4" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">53</text>
+<circle cx="592.0" cy="466.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 54 (theta=210.2 deg, y=0.18, interp=True)</title></circle>
+<text x="592.0" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">54</text>
+<circle cx="666.6" cy="466.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 55 (theta=238.2 deg, y=0.17, interp=True)</title></circle>
+<text x="666.6" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">55</text>
+<circle cx="741.1" cy="466.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 56 (theta=266.2 deg, y=0.17, interp=True)</title></circle>
+<text x="741.1" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">56</text>
+<circle cx="790.9" cy="466.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 57 (theta=294.3 deg, y=0.17, interp=False)</title></circle>
+<text x="790.9" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">57</text>
+<circle cx="815.7" cy="466.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 58 (theta=302.4 deg, y=0.17, interp=False)</title></circle>
+<text x="815.7" y="470.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">58</text>
+<circle cx="865.4" cy="457.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 59 (theta=317.8 deg, y=0.18, interp=True)</title></circle>
+<text x="865.4" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">59</text>
+<circle cx="890.3" cy="457.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 60 (theta=333.3 deg, y=0.19, interp=True)</title></circle>
+<text x="890.3" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">60</text>
+<circle cx="940.0" cy="457.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 61 (theta=348.8 deg, y=0.20, interp=False)</title></circle>
+<text x="940.0" y="460.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">61</text>
+<circle cx="94.9" cy="447.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 62 (theta=8.6 deg, y=0.21, interp=False)</title></circle>
+<text x="94.9" y="451.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">62</text>
+<circle cx="144.6" cy="447.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 63 (theta=29.5 deg, y=0.22, interp=False)</title></circle>
+<text x="144.6" y="451.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">63</text>
+<circle cx="169.4" cy="438.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 64 (theta=39.6 deg, y=0.22, interp=False)</title></circle>
+<text x="169.4" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">64</text>
+<circle cx="194.3" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 65 (theta=48.8 deg, y=0.23, interp=True)</title></circle>
+<text x="194.3" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">65</text>
+<circle cx="219.1" cy="438.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 66 (theta=58.0 deg, y=0.24, interp=False)</title></circle>
+<text x="219.1" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">66</text>
+<circle cx="293.7" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 67 (theta=88.1 deg, y=0.23, interp=True)</title></circle>
+<text x="293.7" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">67</text>
+<circle cx="368.3" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 68 (theta=118.3 deg, y=0.23, interp=True)</title></circle>
+<text x="368.3" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">68</text>
+<circle cx="442.9" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 69 (theta=148.5 deg, y=0.23, interp=True)</title></circle>
+<text x="442.9" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">69</text>
+<circle cx="517.4" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 70 (theta=178.6 deg, y=0.23, interp=True)</title></circle>
+<text x="517.4" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">70</text>
+<circle cx="592.0" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 71 (theta=208.8 deg, y=0.23, interp=True)</title></circle>
+<text x="592.0" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">71</text>
+<circle cx="666.6" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 72 (theta=238.9 deg, y=0.23, interp=True)</title></circle>
+<text x="666.6" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">72</text>
+<circle cx="741.1" cy="438.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 73 (theta=269.1 deg, y=0.23, interp=True)</title></circle>
+<text x="741.1" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">73</text>
+<circle cx="815.7" cy="438.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 74 (theta=299.2 deg, y=0.22, interp=False)</title></circle>
+<text x="815.7" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">74</text>
+<circle cx="815.7" cy="428.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 75 (theta=311.9 deg, y=0.22, interp=False)</title></circle>
+<text x="815.7" y="432.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">75</text>
+<circle cx="840.6" cy="438.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 76 (theta=312.7 deg, y=0.23, interp=False)</title></circle>
+<text x="840.6" y="441.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">76</text>
+<circle cx="915.1" cy="428.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 77 (theta=335.6 deg, y=0.24, interp=False)</title></circle>
+<text x="915.1" y="432.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">77</text>
+<circle cx="70.0" cy="428.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 78 (theta=359.5 deg, y=0.25, interp=False)</title></circle>
+<text x="70.0" y="432.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">78</text>
+<circle cx="119.7" cy="419.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 79 (theta=16.7 deg, y=0.26, interp=False)</title></circle>
+<text x="119.7" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">79</text>
+<circle cx="169.4" cy="419.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 80 (theta=39.1 deg, y=0.27, interp=False)</title></circle>
+<text x="169.4" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">80</text>
+<circle cx="194.3" cy="419.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 81 (theta=47.2 deg, y=0.27, interp=False)</title></circle>
+<text x="194.3" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">81</text>
+<circle cx="219.1" cy="410.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 82 (theta=62.9 deg, y=0.29, interp=False)</title></circle>
+<text x="219.1" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">82</text>
+<circle cx="293.7" cy="410.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 83 (theta=89.9 deg, y=0.29, interp=True)</title></circle>
+<text x="293.7" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">83</text>
+<circle cx="368.3" cy="410.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 84 (theta=116.9 deg, y=0.28, interp=True)</title></circle>
+<text x="368.3" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">84</text>
+<circle cx="418.0" cy="410.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 85 (theta=143.9 deg, y=0.28, interp=True)</title></circle>
+<text x="418.0" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">85</text>
+<circle cx="492.6" cy="410.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 86 (theta=171.0 deg, y=0.28, interp=True)</title></circle>
+<text x="492.6" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">86</text>
+<circle cx="567.1" cy="419.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 87 (theta=198.0 deg, y=0.28, interp=True)</title></circle>
+<text x="567.1" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">87</text>
+<circle cx="641.7" cy="419.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 88 (theta=225.0 deg, y=0.27, interp=True)</title></circle>
+<text x="641.7" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">88</text>
+<circle cx="691.4" cy="419.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 89 (theta=252.0 deg, y=0.27, interp=True)</title></circle>
+<text x="691.4" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">89</text>
+<circle cx="766.0" cy="419.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 90 (theta=279.1 deg, y=0.27, interp=True)</title></circle>
+<text x="766.0" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">90</text>
+<circle cx="840.6" cy="419.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 91 (theta=306.1 deg, y=0.27, interp=False)</title></circle>
+<text x="840.6" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">91</text>
+<circle cx="840.6" cy="419.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 92 (theta=310.3 deg, y=0.27, interp=True)</title></circle>
+<text x="840.6" y="422.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">92</text>
+<circle cx="840.6" cy="410.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 93 (theta=314.5 deg, y=0.28, interp=False)</title></circle>
+<text x="840.6" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">93</text>
+<circle cx="940.0" cy="410.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 94 (theta=345.2 deg, y=0.29, interp=False)</title></circle>
+<text x="940.0" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">94</text>
+<circle cx="70.0" cy="410.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 95 (theta=0.7 deg, y=0.30, interp=False)</title></circle>
+<text x="70.0" y="413.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">95</text>
+<circle cx="119.7" cy="400.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 96 (theta=23.1 deg, y=0.31, interp=False)</title></circle>
+<text x="119.7" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">96</text>
+<circle cx="169.4" cy="400.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 97 (theta=42.9 deg, y=0.31, interp=False)</title></circle>
+<text x="169.4" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">97</text>
+<circle cx="194.3" cy="391.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 98 (theta=45.1 deg, y=0.32, interp=False)</title></circle>
+<text x="194.3" y="394.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">98</text>
+<circle cx="268.9" cy="391.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 99 (theta=75.8 deg, y=0.32, interp=True)</title></circle>
+<text x="268.9" y="394.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">99</text>
+<circle cx="343.4" cy="391.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 100 (theta=106.5 deg, y=0.32, interp=True)</title></circle>
+<text x="343.4" y="394.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">100</text>
+<circle cx="418.0" cy="400.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 101 (theta=137.1 deg, y=0.32, interp=True)</title></circle>
+<text x="418.0" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">101</text>
+<circle cx="492.6" cy="400.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 102 (theta=167.8 deg, y=0.32, interp=True)</title></circle>
+<text x="492.6" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">102</text>
+<circle cx="567.1" cy="400.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 103 (theta=198.5 deg, y=0.32, interp=True)</title></circle>
+<text x="567.1" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">103</text>
+<circle cx="641.7" cy="400.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 104 (theta=229.1 deg, y=0.32, interp=True)</title></circle>
+<text x="641.7" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">104</text>
+<circle cx="716.3" cy="400.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 105 (theta=259.8 deg, y=0.32, interp=True)</title></circle>
+<text x="716.3" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">105</text>
+<circle cx="790.9" cy="400.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 106 (theta=290.5 deg, y=0.32, interp=False)</title></circle>
+<text x="790.9" y="404.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">106</text>
+<circle cx="815.7" cy="391.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 107 (theta=300.2 deg, y=0.32, interp=False)</title></circle>
+<text x="815.7" y="394.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">107</text>
+<circle cx="815.7" cy="381.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 108 (theta=307.5 deg, y=0.32, interp=False)</title></circle>
+<text x="815.7" y="385.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">108</text>
+<circle cx="840.6" cy="391.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 109 (theta=312.6 deg, y=0.32, interp=False)</title></circle>
+<text x="840.6" y="394.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">109</text>
+<circle cx="915.1" cy="391.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 110 (theta=338.0 deg, y=0.33, interp=False)</title></circle>
+<text x="915.1" y="394.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">110</text>
+<circle cx="70.0" cy="381.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 111 (theta=0.9 deg, y=0.34, interp=False)</title></circle>
+<text x="70.0" y="385.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">111</text>
+<circle cx="119.7" cy="381.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 112 (theta=19.5 deg, y=0.35, interp=False)</title></circle>
+<text x="119.7" y="385.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">112</text>
+<circle cx="144.6" cy="362.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 113 (theta=37.3 deg, y=0.36, interp=False)</title></circle>
+<text x="144.6" y="366.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">113</text>
+<circle cx="169.4" cy="372.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 114 (theta=40.4 deg, y=0.36, interp=False)</title></circle>
+<text x="169.4" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">114</text>
+<circle cx="194.3" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 115 (theta=54.8 deg, y=0.36, interp=True)</title></circle>
+<text x="194.3" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">115</text>
+<circle cx="244.0" cy="372.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 116 (theta=69.3 deg, y=0.36, interp=False)</title></circle>
+<text x="244.0" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">116</text>
+<circle cx="318.6" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 117 (theta=98.0 deg, y=0.36, interp=True)</title></circle>
+<text x="318.6" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">117</text>
+<circle cx="393.1" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 118 (theta=126.7 deg, y=0.37, interp=True)</title></circle>
+<text x="393.1" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">118</text>
+<circle cx="467.7" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 119 (theta=155.4 deg, y=0.37, interp=True)</title></circle>
+<text x="467.7" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">119</text>
+<circle cx="517.4" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 120 (theta=184.1 deg, y=0.37, interp=True)</title></circle>
+<text x="517.4" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">120</text>
+<circle cx="592.0" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 121 (theta=212.7 deg, y=0.37, interp=True)</title></circle>
+<text x="592.0" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">121</text>
+<circle cx="666.6" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 122 (theta=241.4 deg, y=0.37, interp=True)</title></circle>
+<text x="666.6" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">122</text>
+<circle cx="741.1" cy="372.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 123 (theta=270.1 deg, y=0.37, interp=True)</title></circle>
+<text x="741.1" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">123</text>
+<circle cx="815.7" cy="372.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 124 (theta=298.8 deg, y=0.37, interp=False)</title></circle>
+<text x="815.7" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">124</text>
+<circle cx="840.6" cy="372.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 125 (theta=311.9 deg, y=0.37, interp=False)</title></circle>
+<text x="840.6" y="375.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">125</text>
+<circle cx="865.4" cy="362.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 126 (theta=321.3 deg, y=0.38, interp=False)</title></circle>
+<text x="865.4" y="366.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">126</text>
+<circle cx="915.1" cy="362.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 127 (theta=343.7 deg, y=0.39, interp=False)</title></circle>
+<text x="915.1" y="366.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">127</text>
+<circle cx="70.0" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 128 (theta=4.0 deg, y=0.40, interp=True)</title></circle>
+<text x="70.0" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">128</text>
+<circle cx="119.7" cy="353.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 129 (theta=24.4 deg, y=0.41, interp=False)</title></circle>
+<text x="119.7" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">129</text>
+<circle cx="169.4" cy="353.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 130 (theta=41.6 deg, y=0.41, interp=False)</title></circle>
+<text x="169.4" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">130</text>
+<circle cx="194.3" cy="353.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 131 (theta=51.6 deg, y=0.41, interp=False)</title></circle>
+<text x="194.3" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">131</text>
+<circle cx="244.0" cy="353.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 132 (theta=72.9 deg, y=0.42, interp=False)</title></circle>
+<text x="244.0" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">132</text>
+<circle cx="318.6" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 133 (theta=101.0 deg, y=0.42, interp=True)</title></circle>
+<text x="318.6" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">133</text>
+<circle cx="393.1" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 134 (theta=129.2 deg, y=0.42, interp=True)</title></circle>
+<text x="393.1" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">134</text>
+<circle cx="467.7" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 135 (theta=157.4 deg, y=0.42, interp=True)</title></circle>
+<text x="467.7" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">135</text>
+<circle cx="542.3" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 136 (theta=185.6 deg, y=0.42, interp=True)</title></circle>
+<text x="542.3" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">136</text>
+<circle cx="592.0" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 137 (theta=213.7 deg, y=0.42, interp=True)</title></circle>
+<text x="592.0" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">137</text>
+<circle cx="666.6" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 138 (theta=241.9 deg, y=0.42, interp=True)</title></circle>
+<text x="666.6" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">138</text>
+<circle cx="741.1" cy="353.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 139 (theta=270.1 deg, y=0.42, interp=True)</title></circle>
+<text x="741.1" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">139</text>
+<circle cx="815.7" cy="353.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 140 (theta=298.3 deg, y=0.42, interp=False)</title></circle>
+<text x="815.7" y="356.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">140</text>
+<circle cx="815.7" cy="343.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 141 (theta=303.5 deg, y=0.42, interp=False)</title></circle>
+<text x="815.7" y="347.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">141</text>
+<circle cx="840.6" cy="343.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 142 (theta=313.9 deg, y=0.42, interp=False)</title></circle>
+<text x="840.6" y="347.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">142</text>
+<circle cx="890.3" cy="343.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 143 (theta=331.1 deg, y=0.43, interp=False)</title></circle>
+<text x="890.3" y="347.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">143</text>
+<circle cx="940.0" cy="334.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 144 (theta=351.5 deg, y=0.44, interp=False)</title></circle>
+<text x="940.0" y="337.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">144</text>
+<circle cx="94.9" cy="334.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 145 (theta=12.8 deg, y=0.45, interp=False)</title></circle>
+<text x="94.9" y="337.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">145</text>
+<circle cx="144.6" cy="334.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 146 (theta=28.3 deg, y=0.45, interp=True)</title></circle>
+<text x="144.6" y="337.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">146</text>
+<circle cx="169.4" cy="325.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 147 (theta=43.8 deg, y=0.46, interp=False)</title></circle>
+<text x="169.4" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">147</text>
+<circle cx="219.1" cy="325.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 148 (theta=60.4 deg, y=0.47, interp=False)</title></circle>
+<text x="219.1" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">148</text>
+<circle cx="293.7" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 149 (theta=85.1 deg, y=0.47, interp=True)</title></circle>
+<text x="293.7" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">149</text>
+<circle cx="343.4" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 150 (theta=109.7 deg, y=0.47, interp=True)</title></circle>
+<text x="343.4" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">150</text>
+<circle cx="393.1" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 151 (theta=134.4 deg, y=0.47, interp=True)</title></circle>
+<text x="393.1" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">151</text>
+<circle cx="467.7" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 152 (theta=159.0 deg, y=0.46, interp=True)</title></circle>
+<text x="467.7" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">152</text>
+<circle cx="517.4" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 153 (theta=183.6 deg, y=0.46, interp=True)</title></circle>
+<text x="517.4" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">153</text>
+<circle cx="592.0" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 154 (theta=208.3 deg, y=0.46, interp=True)</title></circle>
+<text x="592.0" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">154</text>
+<circle cx="641.7" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 155 (theta=232.9 deg, y=0.46, interp=True)</title></circle>
+<text x="641.7" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">155</text>
+<circle cx="716.3" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 156 (theta=257.6 deg, y=0.46, interp=True)</title></circle>
+<text x="716.3" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">156</text>
+<circle cx="766.0" cy="325.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 157 (theta=282.2 deg, y=0.46, interp=True)</title></circle>
+<text x="766.0" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">157</text>
+<circle cx="815.7" cy="315.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 158 (theta=306.9 deg, y=0.46, interp=False)</title></circle>
+<text x="815.7" y="319.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">158</text>
+<circle cx="840.6" cy="325.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 159 (theta=313.7 deg, y=0.47, interp=False)</title></circle>
+<text x="840.6" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">159</text>
+<circle cx="915.1" cy="325.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 160 (theta=340.0 deg, y=0.47, interp=False)</title></circle>
+<text x="915.1" y="328.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">160</text>
+<circle cx="940.0" cy="315.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 161 (theta=348.6 deg, y=0.48, interp=True)</title></circle>
+<text x="940.0" y="319.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">161</text>
+<circle cx="70.0" cy="315.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 162 (theta=357.2 deg, y=0.48, interp=False)</title></circle>
+<text x="70.0" y="319.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">162</text>
+<circle cx="169.4" cy="306.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 163 (theta=39.4 deg, y=0.50, interp=False)</title></circle>
+<text x="169.4" y="309.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">163</text>
+<circle cx="194.3" cy="306.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 164 (theta=48.0 deg, y=0.51, interp=True)</title></circle>
+<text x="194.3" y="309.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">164</text>
+<circle cx="219.1" cy="296.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 165 (theta=56.5 deg, y=0.52, interp=False)</title></circle>
+<text x="219.1" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">165</text>
+<circle cx="268.9" cy="296.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 166 (theta=81.4 deg, y=0.52, interp=True)</title></circle>
+<text x="268.9" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">166</text>
+<circle cx="343.4" cy="296.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 167 (theta=106.3 deg, y=0.52, interp=True)</title></circle>
+<text x="343.4" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">167</text>
+<circle cx="393.1" cy="296.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 168 (theta=131.2 deg, y=0.52, interp=True)</title></circle>
+<text x="393.1" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">168</text>
+<circle cx="467.7" cy="296.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 169 (theta=156.1 deg, y=0.52, interp=True)</title></circle>
+<text x="467.7" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">169</text>
+<circle cx="517.4" cy="296.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 170 (theta=181.0 deg, y=0.52, interp=True)</title></circle>
+<text x="517.4" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">170</text>
+<circle cx="592.0" cy="306.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 171 (theta=205.8 deg, y=0.52, interp=True)</title></circle>
+<text x="592.0" y="309.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">171</text>
+<circle cx="641.7" cy="306.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 172 (theta=230.7 deg, y=0.51, interp=True)</title></circle>
+<text x="641.7" y="309.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">172</text>
+<circle cx="716.3" cy="306.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 173 (theta=255.6 deg, y=0.51, interp=True)</title></circle>
+<text x="716.3" y="309.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">173</text>
+<circle cx="766.0" cy="306.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 174 (theta=280.5 deg, y=0.51, interp=True)</title></circle>
+<text x="766.0" y="309.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">174</text>
+<circle cx="840.6" cy="306.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 175 (theta=305.4 deg, y=0.51, interp=False)</title></circle>
+<text x="840.6" y="309.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">175</text>
+<circle cx="865.4" cy="296.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 176 (theta=323.4 deg, y=0.52, interp=False)</title></circle>
+<text x="865.4" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">176</text>
+<circle cx="915.1" cy="296.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 177 (theta=342.3 deg, y=0.53, interp=True)</title></circle>
+<text x="915.1" y="300.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">177</text>
+<circle cx="70.0" cy="287.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 178 (theta=1.3 deg, y=0.54, interp=True)</title></circle>
+<text x="70.0" y="290.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">178</text>
+<circle cx="119.7" cy="287.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 179 (theta=20.3 deg, y=0.55, interp=False)</title></circle>
+<text x="119.7" y="290.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">179</text>
+<circle cx="169.4" cy="277.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 180 (theta=39.2 deg, y=0.56, interp=False)</title></circle>
+<text x="169.4" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">180</text>
+<circle cx="194.3" cy="277.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 181 (theta=51.8 deg, y=0.56, interp=False)</title></circle>
+<text x="194.3" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">181</text>
+<circle cx="219.1" cy="287.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 182 (theta=57.9 deg, y=0.55, interp=False)</title></circle>
+<text x="219.1" y="290.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">182</text>
+<circle cx="268.9" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 183 (theta=82.1 deg, y=0.56, interp=True)</title></circle>
+<text x="268.9" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">183</text>
+<circle cx="343.4" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 184 (theta=106.3 deg, y=0.56, interp=True)</title></circle>
+<text x="343.4" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">184</text>
+<circle cx="393.1" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 185 (theta=130.5 deg, y=0.56, interp=True)</title></circle>
+<text x="393.1" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">185</text>
+<circle cx="442.9" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 186 (theta=154.7 deg, y=0.56, interp=True)</title></circle>
+<text x="442.9" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">186</text>
+<circle cx="517.4" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 187 (theta=178.8 deg, y=0.56, interp=True)</title></circle>
+<text x="517.4" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">187</text>
+<circle cx="567.1" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 188 (theta=203.0 deg, y=0.56, interp=True)</title></circle>
+<text x="567.1" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">188</text>
+<circle cx="641.7" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 189 (theta=227.2 deg, y=0.57, interp=True)</title></circle>
+<text x="641.7" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">189</text>
+<circle cx="691.4" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 190 (theta=251.4 deg, y=0.57, interp=True)</title></circle>
+<text x="691.4" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">190</text>
+<circle cx="766.0" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 191 (theta=275.6 deg, y=0.57, interp=True)</title></circle>
+<text x="766.0" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">191</text>
+<circle cx="815.7" cy="277.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 192 (theta=299.8 deg, y=0.57, interp=True)</title></circle>
+<text x="815.7" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">192</text>
+<circle cx="865.4" cy="277.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 193 (theta=323.9 deg, y=0.57, interp=False)</title></circle>
+<text x="865.4" y="281.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">193</text>
+<circle cx="915.1" cy="268.3" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 194 (theta=343.3 deg, y=0.59, interp=True)</title></circle>
+<text x="915.1" y="271.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">194</text>
+<circle cx="70.0" cy="258.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 195 (theta=2.6 deg, y=0.60, interp=False)</title></circle>
+<text x="70.0" y="262.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">195</text>
+<circle cx="144.6" cy="258.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 196 (theta=25.7 deg, y=0.61, interp=False)</title></circle>
+<text x="144.6" y="262.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">196</text>
+<circle cx="169.4" cy="249.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 197 (theta=40.0 deg, y=0.62, interp=False)</title></circle>
+<text x="169.4" y="252.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">197</text>
+<circle cx="194.3" cy="249.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 198 (theta=53.1 deg, y=0.62, interp=False)</title></circle>
+<text x="194.3" y="252.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">198</text>
+<circle cx="244.0" cy="258.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 199 (theta=68.1 deg, y=0.61, interp=False)</title></circle>
+<text x="244.0" y="262.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">199</text>
+<circle cx="368.3" cy="249.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 200 (theta=118.9 deg, y=0.62, interp=True)</title></circle>
+<text x="368.3" y="252.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">200</text>
+<circle cx="492.6" cy="240.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 201 (theta=169.7 deg, y=0.64, interp=True)</title></circle>
+<text x="492.6" y="243.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">201</text>
+<circle cx="616.9" cy="240.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 202 (theta=220.5 deg, y=0.65, interp=True)</title></circle>
+<text x="616.9" y="243.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">202</text>
+<circle cx="741.1" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 203 (theta=271.2 deg, y=0.66, interp=True)</title></circle>
+<text x="741.1" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">203</text>
+<circle cx="840.6" cy="211.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 204 (theta=322.0 deg, y=0.68, interp=False)</title></circle>
+<text x="840.6" y="215.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">204</text>
+<circle cx="865.4" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 205 (theta=318.0 deg, y=0.66, interp=True)</title></circle>
+<text x="865.4" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">205</text>
+<circle cx="840.6" cy="240.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 206 (theta=313.9 deg, y=0.63, interp=True)</title></circle>
+<text x="840.6" y="243.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">206</text>
+<circle cx="840.6" cy="249.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 207 (theta=309.8 deg, y=0.61, interp=False)</title></circle>
+<text x="840.6" y="252.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">207</text>
+<circle cx="865.4" cy="249.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 208 (theta=321.6 deg, y=0.62, interp=False)</title></circle>
+<text x="865.4" y="252.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">208</text>
+<circle cx="915.1" cy="240.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 209 (theta=342.3 deg, y=0.64, interp=False)</title></circle>
+<text x="915.1" y="243.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">209</text>
+<circle cx="70.0" cy="240.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 210 (theta=359.9 deg, y=0.65, interp=False)</title></circle>
+<text x="70.0" y="243.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">210</text>
+<circle cx="119.7" cy="230.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 211 (theta=21.1 deg, y=0.66, interp=False)</title></circle>
+<text x="119.7" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">211</text>
+<circle cx="169.4" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 212 (theta=35.7 deg, y=0.67, interp=True)</title></circle>
+<text x="169.4" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">212</text>
+<circle cx="194.3" cy="221.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 213 (theta=50.3 deg, y=0.68, interp=False)</title></circle>
+<text x="194.3" y="224.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">213</text>
+<circle cx="244.0" cy="221.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 214 (theta=69.8 deg, y=0.68, interp=False)</title></circle>
+<text x="244.0" y="224.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">214</text>
+<circle cx="268.9" cy="230.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 215 (theta=78.5 deg, y=0.67, interp=False)</title></circle>
+<text x="268.9" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">215</text>
+<circle cx="343.4" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 216 (theta=106.3 deg, y=0.67, interp=True)</title></circle>
+<text x="343.4" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">216</text>
+<circle cx="393.1" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 217 (theta=134.2 deg, y=0.67, interp=True)</title></circle>
+<text x="393.1" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">217</text>
+<circle cx="467.7" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 218 (theta=162.0 deg, y=0.67, interp=True)</title></circle>
+<text x="467.7" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">218</text>
+<circle cx="542.3" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 219 (theta=189.8 deg, y=0.67, interp=True)</title></circle>
+<text x="542.3" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">219</text>
+<circle cx="616.9" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 220 (theta=217.6 deg, y=0.67, interp=True)</title></circle>
+<text x="616.9" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">220</text>
+<circle cx="691.4" cy="230.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 221 (theta=245.4 deg, y=0.67, interp=True)</title></circle>
+<text x="691.4" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">221</text>
+<circle cx="716.3" cy="221.1" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 222 (theta=273.3 deg, y=0.67, interp=True)</title></circle>
+<text x="716.3" y="224.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">222</text>
+<circle cx="815.7" cy="230.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 223 (theta=301.1 deg, y=0.67, interp=False)</title></circle>
+<text x="815.7" y="234.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">223</text>
+<circle cx="840.6" cy="221.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 224 (theta=309.9 deg, y=0.68, interp=False)</title></circle>
+<text x="840.6" y="224.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">224</text>
+<circle cx="865.4" cy="221.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 225 (theta=315.1 deg, y=0.68, interp=False)</title></circle>
+<text x="865.4" y="224.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">225</text>
+<circle cx="940.0" cy="211.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 226 (theta=345.6 deg, y=0.70, interp=False)</title></circle>
+<text x="940.0" y="215.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">226</text>
+<circle cx="70.0" cy="202.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 227 (theta=2.5 deg, y=0.71, interp=False)</title></circle>
+<text x="70.0" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">227</text>
+<circle cx="119.7" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 228 (theta=19.2 deg, y=0.72, interp=True)</title></circle>
+<text x="119.7" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">228</text>
+<circle cx="169.4" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 229 (theta=35.8 deg, y=0.73, interp=True)</title></circle>
+<text x="169.4" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">229</text>
+<circle cx="169.4" cy="183.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 230 (theta=52.5 deg, y=0.74, interp=False)</title></circle>
+<text x="169.4" y="186.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">230</text>
+<circle cx="194.3" cy="192.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 231 (theta=47.5 deg, y=0.73, interp=False)</title></circle>
+<text x="194.3" y="196.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">231</text>
+<circle cx="268.9" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 232 (theta=75.2 deg, y=0.73, interp=True)</title></circle>
+<text x="268.9" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">232</text>
+<circle cx="318.6" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 233 (theta=102.8 deg, y=0.73, interp=True)</title></circle>
+<text x="318.6" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">233</text>
+<circle cx="393.1" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 234 (theta=130.5 deg, y=0.73, interp=True)</title></circle>
+<text x="393.1" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">234</text>
+<circle cx="467.7" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 235 (theta=158.1 deg, y=0.73, interp=True)</title></circle>
+<text x="467.7" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">235</text>
+<circle cx="542.3" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 236 (theta=185.8 deg, y=0.73, interp=True)</title></circle>
+<text x="542.3" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">236</text>
+<circle cx="592.0" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 237 (theta=213.5 deg, y=0.73, interp=True)</title></circle>
+<text x="592.0" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">237</text>
+<circle cx="666.6" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 238 (theta=241.1 deg, y=0.73, interp=True)</title></circle>
+<text x="666.6" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">238</text>
+<circle cx="741.1" cy="202.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 239 (theta=268.8 deg, y=0.73, interp=True)</title></circle>
+<text x="741.1" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">239</text>
+<circle cx="815.7" cy="202.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 240 (theta=296.5 deg, y=0.72, interp=False)</title></circle>
+<text x="815.7" y="205.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">240</text>
+<circle cx="840.6" cy="192.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 241 (theta=309.5 deg, y=0.74, interp=False)</title></circle>
+<text x="840.6" y="196.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">241</text>
+<circle cx="865.4" cy="192.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 242 (theta=320.8 deg, y=0.75, interp=False)</title></circle>
+<text x="865.4" y="196.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">242</text>
+<circle cx="915.1" cy="183.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 243 (theta=343.5 deg, y=0.76, interp=False)</title></circle>
+<text x="915.1" y="186.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">243</text>
+<circle cx="70.0" cy="183.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 244 (theta=1.9 deg, y=0.77, interp=False)</title></circle>
+<text x="70.0" y="186.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">244</text>
+<circle cx="119.7" cy="173.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 245 (theta=20.6 deg, y=0.79, interp=False)</title></circle>
+<text x="119.7" y="177.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">245</text>
+<circle cx="169.4" cy="173.9" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 246 (theta=37.6 deg, y=0.79, interp=True)</title></circle>
+<text x="169.4" y="177.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">246</text>
+<circle cx="194.3" cy="164.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 247 (theta=54.6 deg, y=0.79, interp=False)</title></circle>
+<text x="194.3" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">247</text>
+<circle cx="219.1" cy="164.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 248 (theta=65.0 deg, y=0.79, interp=False)</title></circle>
+<text x="219.1" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">248</text>
+<circle cx="293.7" cy="164.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 249 (theta=92.7 deg, y=0.79, interp=True)</title></circle>
+<text x="293.7" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">249</text>
+<circle cx="368.3" cy="164.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 250 (theta=120.4 deg, y=0.79, interp=True)</title></circle>
+<text x="368.3" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">250</text>
+<circle cx="442.9" cy="164.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 251 (theta=148.1 deg, y=0.79, interp=True)</title></circle>
+<text x="442.9" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">251</text>
+<circle cx="517.4" cy="164.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 252 (theta=175.8 deg, y=0.79, interp=True)</title></circle>
+<text x="517.4" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">252</text>
+<circle cx="567.1" cy="164.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 253 (theta=203.5 deg, y=0.79, interp=True)</title></circle>
+<text x="567.1" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">253</text>
+<circle cx="641.7" cy="164.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 254 (theta=231.2 deg, y=0.79, interp=True)</title></circle>
+<text x="641.7" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">254</text>
+<circle cx="716.3" cy="164.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 255 (theta=259.0 deg, y=0.79, interp=True)</title></circle>
+<text x="716.3" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">255</text>
+<circle cx="790.9" cy="164.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 256 (theta=286.7 deg, y=0.79, interp=False)</title></circle>
+<text x="790.9" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">256</text>
+<circle cx="815.7" cy="164.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 257 (theta=300.9 deg, y=0.81, interp=False)</title></circle>
+<text x="815.7" y="167.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">257</text>
+<circle cx="815.7" cy="155.0" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 258 (theta=304.0 deg, y=0.82, interp=True)</title></circle>
+<text x="815.7" y="158.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">258</text>
+<circle cx="840.6" cy="145.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 259 (theta=307.0 deg, y=0.84, interp=False)</title></circle>
+<text x="840.6" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">259</text>
+<circle cx="890.3" cy="145.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 260 (theta=331.7 deg, y=0.84, interp=False)</title></circle>
+<text x="890.3" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">260</text>
+<circle cx="940.0" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 261 (theta=353.2 deg, y=0.85, interp=True)</title></circle>
+<text x="940.0" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">261</text>
+<circle cx="94.9" cy="136.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 262 (theta=14.8 deg, y=0.85, interp=False)</title></circle>
+<text x="94.9" y="139.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">262</text>
+<circle cx="144.6" cy="136.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 263 (theta=28.5 deg, y=0.87, interp=False)</title></circle>
+<text x="144.6" y="139.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">263</text>
+<circle cx="244.0" cy="126.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 264 (theta=65.7 deg, y=0.87, interp=False)</title></circle>
+<text x="244.0" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">264</text>
+<circle cx="244.0" cy="145.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 265 (theta=70.7 deg, y=0.85, interp=False)</title></circle>
+<text x="244.0" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">265</text>
+<circle cx="318.6" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 266 (theta=98.2 deg, y=0.85, interp=True)</title></circle>
+<text x="318.6" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">266</text>
+<circle cx="393.1" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 267 (theta=125.6 deg, y=0.85, interp=True)</title></circle>
+<text x="393.1" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">267</text>
+<circle cx="442.9" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 268 (theta=153.1 deg, y=0.85, interp=True)</title></circle>
+<text x="442.9" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">268</text>
+<circle cx="517.4" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 269 (theta=180.6 deg, y=0.85, interp=True)</title></circle>
+<text x="517.4" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">269</text>
+<circle cx="592.0" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 270 (theta=208.1 deg, y=0.85, interp=True)</title></circle>
+<text x="592.0" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">270</text>
+<circle cx="666.6" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 271 (theta=235.5 deg, y=0.85, interp=True)</title></circle>
+<text x="666.6" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">271</text>
+<circle cx="716.3" cy="145.6" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 272 (theta=263.0 deg, y=0.85, interp=True)</title></circle>
+<text x="716.3" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">272</text>
+<circle cx="766.0" cy="136.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 273 (theta=290.5 deg, y=0.85, interp=False)</title></circle>
+<text x="766.0" y="139.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">273</text>
+<circle cx="790.9" cy="145.6" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 274 (theta=293.5 deg, y=0.85, interp=False)</title></circle>
+<text x="790.9" y="149.1" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">274</text>
+<circle cx="840.6" cy="136.1" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 275 (theta=306.1 deg, y=0.87, interp=False)</title></circle>
+<text x="840.6" y="139.6" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">275</text>
+<circle cx="840.6" cy="126.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 276 (theta=313.6 deg, y=0.89, interp=False)</title></circle>
+<text x="840.6" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">276</text>
+<circle cx="890.3" cy="117.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 277 (theta=332.7 deg, y=0.90, interp=True)</title></circle>
+<text x="890.3" y="120.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">277</text>
+<circle cx="940.0" cy="107.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 278 (theta=351.7 deg, y=0.92, interp=False)</title></circle>
+<text x="940.0" y="111.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">278</text>
+<circle cx="94.9" cy="98.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 279 (theta=9.0 deg, y=0.94, interp=False)</title></circle>
+<text x="94.9" y="101.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">279</text>
+<circle cx="119.7" cy="107.8" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 280 (theta=21.3 deg, y=0.92, interp=True)</title></circle>
+<text x="119.7" y="111.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">280</text>
+<circle cx="144.6" cy="117.2" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 281 (theta=33.6 deg, y=0.89, interp=True)</title></circle>
+<text x="144.6" y="120.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">281</text>
+<circle cx="194.3" cy="126.7" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 282 (theta=46.0 deg, y=0.87, interp=False)</title></circle>
+<text x="194.3" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">282</text>
+<circle cx="293.7" cy="126.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 283 (theta=85.2 deg, y=0.88, interp=True)</title></circle>
+<text x="293.7" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">283</text>
+<circle cx="368.3" cy="126.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 284 (theta=124.5 deg, y=0.88, interp=True)</title></circle>
+<text x="368.3" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">284</text>
+<circle cx="467.7" cy="126.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 285 (theta=163.7 deg, y=0.88, interp=True)</title></circle>
+<text x="467.7" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">285</text>
+<circle cx="567.1" cy="126.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 286 (theta=203.0 deg, y=0.89, interp=True)</title></circle>
+<text x="567.1" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">286</text>
+<circle cx="666.6" cy="126.7" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 287 (theta=242.2 deg, y=0.89, interp=True)</title></circle>
+<text x="666.6" y="130.2" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">287</text>
+<circle cx="766.0" cy="117.2" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 288 (theta=281.5 deg, y=0.89, interp=False)</title></circle>
+<text x="766.0" y="120.7" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">288</text>
+<circle cx="790.9" cy="107.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 289 (theta=287.1 deg, y=0.91, interp=False)</title></circle>
+<text x="790.9" y="111.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">289</text>
+<circle cx="815.7" cy="107.8" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 290 (theta=303.4 deg, y=0.93, interp=False)</title></circle>
+<text x="815.7" y="111.3" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">290</text>
+<circle cx="840.6" cy="98.3" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 291 (theta=309.1 deg, y=0.94, interp=False)</title></circle>
+<text x="840.6" y="101.8" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">291</text>
+<circle cx="865.4" cy="88.9" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 292 (theta=319.9 deg, y=0.97, interp=False)</title></circle>
+<text x="865.4" y="92.4" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">292</text>
+<circle cx="915.1" cy="79.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 293 (theta=342.9 deg, y=0.98, interp=False)</title></circle>
+<text x="915.1" y="82.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">293</text>
+<circle cx="70.0" cy="79.4" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 294 (theta=3.5 deg, y=0.98, interp=False)</title></circle>
+<text x="70.0" y="82.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">294</text>
+<circle cx="119.7" cy="70.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 295 (theta=23.3 deg, y=1.00, interp=False)</title></circle>
+<text x="119.7" y="73.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">295</text>
+<circle cx="144.6" cy="70.0" r="8" fill="#22c55e" stroke="#dcfce7" stroke-width="1.5"><title>Node 296 (theta=33.9 deg, y=0.99, interp=False)</title></circle>
+<text x="144.6" y="73.5" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">296</text>
+<circle cx="169.4" cy="79.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 297 (theta=44.4 deg, y=0.99, interp=True)</title></circle>
+<text x="169.4" y="82.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">297</text>
+<circle cx="194.3" cy="79.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 298 (theta=55.0 deg, y=0.98, interp=True)</title></circle>
+<text x="194.3" y="82.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">298</text>
+<circle cx="244.0" cy="79.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 299 (theta=65.6 deg, y=0.98, interp=True)</title></circle>
+<text x="244.0" y="82.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">299</text>
+<circle cx="268.9" cy="79.4" r="8" fill="#f59e0b" stroke="#fef08a" stroke-width="1.5"><title>Node 300 (theta=76.1 deg, y=0.97, interp=True)</title></circle>
+<text x="268.9" y="82.9" fill="#0f172a" font-family="monospace" font-size="8" font-weight="bold" text-anchor="middle">300</text>
+</svg>

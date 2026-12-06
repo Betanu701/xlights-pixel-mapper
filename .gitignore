@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.fseq
+*.rgb
+*.mp4
+*.mov
+live_capture/
+backups_*/
+demo_output/
