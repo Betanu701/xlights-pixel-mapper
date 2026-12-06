@@ -26,20 +26,34 @@ from codebook import (
     gray_to_int,
     int_to_gray,
 )
+from fpp_discovery import (
+    build_countdown_and_discovery_slot_buffers,
+    build_max_led_fpp_config,
+    extract_ports_from_fpp_config,
+    stream_fpp_discovery,
+)
 from fpp_generator import (
     ControllerPortConfig,
     DDP_PORT,
     E131_PORT,
     build_ddp_frame_packets,
     build_ddp_packet,
+    build_discovered_fpp_config_from_solve,
     build_discovered_kulp_config_from_solve,
     build_discovery_all_ports_ddp_packets,
+    build_e131_frame_packets,
     build_e131_sacn_packet,
     build_fseq_v2_bytes,
     generate_discovery_all_ports_config,
+    generate_fpp_bbb_strings_json,
+    generate_fpp_discovery_all_ports_config,
+    generate_fpp_outputs_json,
+    generate_fpp_pi_pixel_strings_json,
     generate_fpp_playlist_json,
+    generate_fpp_universes_json,
     generate_kulp_outputs_json,
     stream_discovery_all_ports_ddp,
+    stream_e131_frames,
     write_calibration_fseq,
 )
 from solver import (
@@ -361,6 +375,132 @@ class TestFppGenerator(unittest.TestCase):
         self.assertEqual(kulp_out["outputs"][1]["portNumber"], 6)  # 0-based for Port 7
         self.assertEqual(kulp_out["outputs"][1]["virtualStrings"][0]["pixelCount"], 220)
         self.assertEqual(kulp_out["outputs"][1]["virtualStrings"][0]["startChannel"], 450)
+
+    def test_universal_fpp_outputs_pi_dpipixels_and_universes(self) -> None:
+        ports = [
+            ControllerPortConfig(port=1, start_channel=1, pixel_count=300, model_name="Col_1"),
+            ControllerPortConfig(port=2, start_channel=901, pixel_count=200, model_name="Col_2"),
+        ]
+
+        # 1. Raspberry Pi RPIWS281X (co-pixelStrings.json)
+        pi_cfg = generate_fpp_pi_pixel_strings_json(ports, driver_type="RPIWS281X", sub_type="PiHat")
+        pi_co = pi_cfg["channelOutputs"][0]
+        self.assertEqual(pi_co["type"], "RPIWS281X")
+        self.assertEqual(pi_co["subType"], "PiHat")
+        self.assertEqual(pi_co["channelCount"], 1500)
+        self.assertEqual(pi_co["outputs"][1]["virtualStrings"][0]["pixelCount"], 200)
+
+        # 2. Raspberry Pi DPIPixels (co-pixelStrings.json)
+        dpi_cfg = generate_fpp_outputs_json(ports, target_type="dpipixels", sub_type="DPIPixels-24")
+        dpi_co = dpi_cfg["channelOutputs"][0]
+        self.assertEqual(dpi_co["type"], "DPIPixels")
+        self.assertEqual(dpi_co["subType"], "DPIPixels-24")
+        self.assertEqual(len(dpi_co["outputs"]), 2)
+
+        # 3. FPP Universe Outputs: DDP and E1.31 (co-universes.json)
+        ddp_univ = generate_fpp_universes_json(ports, protocol="DDP", unicast_address="192.168.1.80")
+        u_block = ddp_univ["channelOutputs"][0]
+        self.assertEqual(u_block["type"], "universes")
+        self.assertEqual(len(u_block["universes"]), 2)
+        self.assertEqual(u_block["universes"][0]["type"], 4)
+        self.assertEqual(u_block["universes"][0]["protocol"], "DDP")
+        self.assertEqual(u_block["universes"][0]["channelCount"], 900)
+
+        e131_univ = generate_fpp_outputs_json(
+            ports, target_type="e131", unicast_address="192.168.1.81"
+        )
+        e_list = e131_univ["channelOutputs"][0]["universes"]
+        self.assertEqual(e_list[0]["type"], 1)
+        self.assertEqual(e_list[0]["protocol"], "E1.31")
+        # 900 channels / 510 channels per universe = 2 universes
+        self.assertEqual(e_list[0]["universeCount"], 2)
+        self.assertEqual(e_list[1]["id"], 3)
+
+        # 4. E1.31 frame packet splitting (300 pixels = 2 universes of 170 + 130 pixels)
+        rgb_frame = [(255, 0, 128) for _ in range(300)]
+        e131_pkts = build_e131_frame_packets(rgb_frame, start_universe=10, sequence_num=4)
+        self.assertEqual(len(e131_pkts), 2)
+        self.assertEqual(stream_e131_frames("127.0.0.1", [rgb_frame], dry_run=True), 2)
+
+        # 5. Universal discovery all-ports and solved config builder for Pi & Universes
+        pi_disc = generate_fpp_discovery_all_ports_config(
+            num_ports=2, max_pixels_per_port=1600, target_type="pi"
+        )
+        self.assertEqual(pi_disc["channelOutputs"][0]["type"], "RPIWS281X")
+        self.assertEqual(pi_disc["channelOutputs"][0]["channelCount"], 2 * 1600 * 3)
+
+        solved_pi = build_discovered_fpp_config_from_solve(
+            [(1, 1, 299), (1, 2, 149)], target_type="pi"
+        )
+        self.assertEqual(solved_pi["fpp_config"]["channelOutputs"][0]["type"], "RPIWS281X")
+        self.assertEqual(solved_pi["xmodel_bindings"][0]["pixel_count"], 300)
+        self.assertEqual(solved_pi["xmodel_bindings"][1]["pixel_count"], 150)
+
+    def test_fpp_discovery_expansion_and_dry_run_across_platforms(self) -> None:
+        # 1. Expand Raspberry Pi co-pixelStrings.json to 1600 pixels/port
+        orig_pi = generate_fpp_pi_pixel_strings_json(
+            [
+                ControllerPortConfig(port=1, start_channel=1, pixel_count=100, model_name="PiPort1"),
+                ControllerPortConfig(port=2, start_channel=301, pixel_count=100, model_name="PiPort2"),
+            ],
+            driver_type="RPIWS281X",
+        )
+        exp_pi, pi_ports = build_max_led_fpp_config(orig_pi, max_pixels_per_port=1600)
+        self.assertEqual(len(pi_ports), 2)
+        self.assertEqual(pi_ports[0], (1, 1, 1600, "PiPort1"))
+        self.assertEqual(pi_ports[1], (2, 4801, 1600, "PiPort2"))
+        self.assertEqual(extract_ports_from_fpp_config(exp_pi), pi_ports)
+
+        # 2. Expand FPP co-universes.json to 1600 pixels/port
+        orig_univ = generate_fpp_universes_json(
+            [
+                ControllerPortConfig(port=1, start_channel=1, pixel_count=150, model_name="WLED_1"),
+                ControllerPortConfig(port=2, start_channel=451, pixel_count=150, model_name="WLED_2"),
+            ],
+            protocol="E1.31",
+        )
+        exp_univ, univ_ports = build_max_led_fpp_config(orig_univ, max_pixels_per_port=1600)
+        self.assertEqual(len(univ_ports), 2)
+        self.assertEqual(univ_ports[0], (1, 1, 1600, "WLED_1"))
+        self.assertEqual(univ_ports[1], (2, 4801, 1600, "WLED_2"))
+        # 4800 channels / 510 channels per universe = 10 E1.31 universes
+        self.assertEqual(exp_univ["channelOutputs"][0]["universes"][0]["universeCount"], 10)
+        self.assertEqual(extract_ports_from_fpp_config(exp_univ), univ_ports)
+
+        # 3. Verify countdown + 23-slot discovery buffer builder and dry-run streamer (DDP & E1.31)
+        min_ch, max_ch, cd_slots, disc_slots = build_countdown_and_discovery_slot_buffers(
+            ports=[(1, 1, 50, "TestPort1")],
+            controller_id=1,
+            countdown_sec=1,
+        )
+        self.assertEqual(min_ch, 1)
+        self.assertEqual(max_ch, 150)
+        self.assertEqual(len(cd_slots), 7)  # 5 slots for 1s strobe + 2 dark guard slots
+        self.assertEqual(len(disc_slots), 23)
+
+        ddp_summary = stream_fpp_discovery(
+            host="127.0.0.1",
+            target_port=1,
+            countdown_sec=1,
+            max_pixels_per_port=1600,
+            protocol="ddp",
+            dry_run=True,
+        )
+        self.assertEqual(ddp_summary["protocol"], "DDP")
+        self.assertEqual(ddp_summary["stream_fps"], 20)
+        self.assertGreater(ddp_summary["packets_sent"], 0)
+
+        e131_summary = stream_fpp_discovery(
+            host="127.0.0.1",
+            target_port=1,
+            countdown_sec=1,
+            max_pixels_per_port=1600,
+            protocol="e131",
+            dry_run=True,
+        )
+        self.assertEqual(e131_summary["protocol"], "E1.31")
+        self.assertEqual(e131_summary["stream_fps"], 20)
+        self.assertGreater(e131_summary["packets_sent"], 0)
 
 
 class TestSolverAndExporters(unittest.TestCase):

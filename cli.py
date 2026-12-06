@@ -1,12 +1,17 @@
-"""Command-line interface for the zero-dependency xLights + FPP + Kulp Pixel Mapper.
+"""Command-line interface for the zero-dependency xLights + Universal FPP Pixel Mapper.
+
+Works with any hardware running FPP (Falcon Player):
+- BeagleBone / PocketBeagle capes (`co-bbbStrings.json`: Falcon, Kulp, Hanson, etc.)
+- Raspberry Pi pixel hats & direct GPIO (`co-pixelStrings.json`: `RPIWS281X`, `DPIPixels`)
+- FPP Universe / Network controllers (`co-universes.json`: `DDP`, `E1.31` / sACN)
 
 Supports:
-1. `generate-fseq`: Generate calibration `.fseq` + Kulp/FPP output JSON configs.
+1. `generate-fseq`: Generate calibration `.fseq` + FPP channel output JSON configs.
 2. `solve`: Solve 360-degree cylindrical column or 2D net/matrix pixel maps from
    camera observation JSON files and export `.xmodel`, `.csv`, and `.svg`.
 3. `simulate`: End-to-end synthetic multi-camera simulation for testing/verification.
 4. `discover`: Zero-config "Light Up Everything" all-ports 23-slot DDP discovery mode.
-5. `extract-video`: Extract pixel observations and auto-discovered Kulp configs from
+5. `extract-video`: Extract pixel observations and auto-discovered FPP configs from
    a video file or raw RGB/PPM camera frames.
 """
 
@@ -21,8 +26,11 @@ from typing import List, Optional, Sequence
 from codebook import CodebookConfig, SixColorCodebookConfig
 from fpp_generator import (
     ControllerPortConfig,
+    build_discovered_fpp_config_from_solve,
     build_discovered_kulp_config_from_solve,
     generate_discovery_all_ports_config,
+    generate_fpp_discovery_all_ports_config,
+    generate_fpp_outputs_json,
     generate_fpp_playlist_json,
     generate_kulp_outputs_json,
     stream_discovery_all_ports_ddp,
@@ -96,17 +104,30 @@ def generate_synthetic_cylinder_observations(
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="xlights-pixel-mapper",
-        description="Zero-dependency 360 cylindrical column & 2D net pixel mapper for xLights + FPP + Kulp",
+        description="Zero-dependency 360 cylindrical column & 2D net pixel mapper for xLights + any FPP (Falcon Player) device",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
     # 1. generate-fseq
-    p_fseq = sub.add_parser("generate-fseq", help="Generate calibration FSEQ v2.0 and Kulp config")
+    p_fseq = sub.add_parser("generate-fseq", help="Generate calibration FSEQ v2.0 and FPP output config")
     p_fseq.add_argument("--num-pixels", type=int, required=True, help="Total pixels in string/model")
     p_fseq.add_argument("--output-fseq", type=Path, required=True, help="Output .fseq file path")
-    p_fseq.add_argument("--output-kulp-json", type=Path, default=None, help="Optional Kulp output JSON path")
+    p_fseq.add_argument(
+        "--output-fpp-json",
+        "--output-kulp-json",
+        dest="output_fpp_json",
+        type=Path,
+        default=None,
+        help="Optional FPP output JSON path (co-bbbStrings / co-pixelStrings / co-universes)",
+    )
+    p_fseq.add_argument(
+        "--target-type",
+        choices=["bbb", "pi", "dpipixels", "ddp", "e131"],
+        default="bbb",
+        help="FPP output target type: bbb (BeagleBone/PocketBeagle), pi (RPIWS281X), dpipixels (DPIPixels), ddp, or e131",
+    )
     p_fseq.add_argument("--start-channel", type=int, default=1, help="1-based start channel")
-    p_fseq.add_argument("--port", type=int, default=1, help="Kulp controller port number (1-based)")
+    p_fseq.add_argument("--port", type=int, default=1, help="Controller port/output number (1-based)")
     p_fseq.add_argument("--step-ms", type=int, default=250, help="Duration per calibration frame in ms")
     p_fseq.add_argument("--model-name", type=str, default="Column360", help="Model name")
 
@@ -136,29 +157,44 @@ def build_parser() -> argparse.ArgumentParser:
     # 4. discover
     p_disc = sub.add_parser(
         "discover",
-        help="Zero-config 'Light Up Everything' all-ports 23-slot DDP discovery mode",
+        help="Zero-config 'Light Up Everything' all-ports 23-slot DDP discovery mode for any FPP controller",
     )
     p_disc.add_argument(
         "--controllers",
         type=str,
         default="192.168.1.50",
-        help="Comma-separated list of Kulp/FPP controller IPs (e.g. 192.168.1.50,192.168.1.51)",
+        help="Comma-separated list of FPP controller IPs/hosts (e.g. fpp.local,192.168.1.50)",
     )
     p_disc.add_argument("--num-ports", type=int, default=16, help="Number of output ports per controller")
-    p_disc.add_argument("--max-pixels-per-port", type=int, default=1600, help="Max pixels per port (1600 @ 20fps WS281x Kulp/FPP ceiling)")
-    p_disc.add_argument("--board-type", type=str, default="K16A-B", help="Kulp/FPP board type")
+    p_disc.add_argument("--max-pixels-per-port", type=int, default=1600, help="Max pixels per port (1600 @ 20fps WS281x FPP ceiling)")
     p_disc.add_argument(
+        "--target-type",
+        choices=["bbb", "pi", "dpipixels", "ddp", "e131"],
+        default="bbb",
+        help="FPP output target type: bbb, pi, dpipixels, ddp, or e131",
+    )
+    p_disc.add_argument(
+        "--sub-type",
+        "--board-type",
+        dest="board_type",
+        type=str,
+        default="K16A-B",
+        help="FPP cape/hat subType (e.g. K16A-B, F16-B, PiHat, DPIPixels-24)",
+    )
+    p_disc.add_argument(
+        "--output-fpp-config",
         "--output-kulp-config",
+        dest="output_fpp_config",
         type=Path,
         default=None,
-        help="Output path for all-ports discovery co-bbbStrings.json",
+        help="Output path for all-ports discovery FPP config JSON (co-bbbStrings / co-pixelStrings / co-universes)",
     )
     p_disc.add_argument("--dry-run", action="store_true", help="Generate packets without sending UDP socket traffic")
 
     # 5. extract-video
     p_ext = sub.add_parser(
         "extract-video",
-        help="Extract pixel observations and auto-discovered Kulp config from video or raw RGB frames",
+        help="Extract pixel observations and auto-discovered FPP config from video or raw RGB frames",
     )
     p_ext.add_argument(
         "--video",
@@ -174,7 +210,20 @@ def build_parser() -> argparse.ArgumentParser:
     )
     p_ext.add_argument("--num-pixels", type=int, default=1600, help="Max pixels per port in codebook (1600 @ 20fps)")
     p_ext.add_argument("--view-angle-deg", type=float, default=0.0, help="Camera azimuth view angle in degrees")
-    p_ext.add_argument("--board-type", type=str, default="K16A-B", help="Kulp board type for auto-config")
+    p_ext.add_argument(
+        "--target-type",
+        choices=["bbb", "pi", "dpipixels", "ddp", "e131"],
+        default="bbb",
+        help="FPP output target type: bbb, pi, dpipixels, ddp, or e131",
+    )
+    p_ext.add_argument(
+        "--sub-type",
+        "--board-type",
+        dest="board_type",
+        type=str,
+        default="K16A-B",
+        help="FPP cape/hat subType for auto-config",
+    )
     p_ext.add_argument(
         "--output-observations",
         type=Path,
@@ -182,10 +231,12 @@ def build_parser() -> argparse.ArgumentParser:
         help="Output observations JSON file path",
     )
     p_ext.add_argument(
+        "--output-discovered-fpp-json",
         "--output-discovered-kulp-json",
+        dest="output_discovered_fpp_json",
         type=Path,
         default=None,
-        help="Optional output path for auto-discovered Kulp co-bbbStrings.json and xmodel bindings",
+        help="Optional output path for auto-discovered FPP config JSON and xmodel bindings",
     )
 
     return parser
@@ -203,21 +254,27 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
             step_time_ms=args.step_ms,
             start_channel=args.start_channel,
         )
-        if args.output_kulp_json is not None:
+        if args.output_fpp_json is not None:
             port_cfg = ControllerPortConfig(
                 port=args.port,
                 start_channel=args.start_channel,
                 pixel_count=args.num_pixels,
                 model_name=args.model_name,
             )
+            fpp_outputs = generate_fpp_outputs_json(
+                [port_cfg],
+                target_type=args.target_type,
+                sub_type="K8-B",
+            )
             payload = {
-                "kulpChannelOutputs": generate_kulp_outputs_json([port_cfg]),
+                "fppChannelOutputs": fpp_outputs,
+                "kulpChannelOutputs": fpp_outputs,
                 "fppPlaylist": generate_fpp_playlist_json(
                     playlist_name=f"Calibrate_{args.model_name}",
                     fseq_filename=args.output_fseq.name,
                 ),
             }
-            args.output_kulp_json.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+            args.output_fpp_json.write_text(json.dumps(payload, indent=2), encoding="utf-8")
         return 0
 
     if args.command == "solve":
@@ -277,13 +334,15 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     if args.command == "discover":
         controller_ips = [ip.strip() for ip in args.controllers.split(",") if ip.strip()]
-        kulp_cfg = generate_discovery_all_ports_config(
+        fpp_cfg = generate_fpp_discovery_all_ports_config(
             num_ports=args.num_ports,
             max_pixels_per_port=args.max_pixels_per_port,
-            board_type=args.board_type,
+            target_type=args.target_type,
+            sub_type=args.board_type,
+            unicast_address=controller_ips[0] if controller_ips else "192.168.1.50",
         )
-        if args.output_kulp_config is not None:
-            args.output_kulp_config.write_text(json.dumps(kulp_cfg, indent=2), encoding="utf-8")
+        if args.output_fpp_config is not None:
+            args.output_fpp_config.write_text(json.dumps(fpp_cfg, indent=2), encoding="utf-8")
         stream_discovery_all_ports_ddp(
             controller_ips=controller_ips,
             num_ports_per_controller=args.num_ports,
@@ -331,18 +390,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         }
         args.output_observations.write_text(json.dumps(obs_payload, indent=2), encoding="utf-8")
 
-        if args.output_discovered_kulp_json is not None:
-            discovered_kulp = build_discovered_kulp_config_from_solve(
+        if args.output_discovered_fpp_json is not None:
+            discovered_fpp = build_discovered_fpp_config_from_solve(
                 discovered_observations=[r.to_dict() for r in ext_res.records],
-                board_type=args.board_type,
+                target_type=args.target_type,
+                sub_type=args.board_type,
             )
-            # Make serializable copy (ControllerPortConfig -> dict)
-            serializable_kulp = {
-                "kulp_config": discovered_kulp["kulp_config"],
-                "xmodel_bindings": discovered_kulp["xmodel_bindings"],
+            serializable_fpp = {
+                "target_type": args.target_type,
+                "fpp_config": discovered_fpp["fpp_config"],
+                "kulp_config": discovered_fpp["kulp_config"],
+                "xmodel_bindings": discovered_fpp["xmodel_bindings"],
             }
-            args.output_discovered_kulp_json.write_text(
-                json.dumps(serializable_kulp, indent=2), encoding="utf-8"
+            args.output_discovered_fpp_json.write_text(
+                json.dumps(serializable_fpp, indent=2), encoding="utf-8"
             )
         return 0
 

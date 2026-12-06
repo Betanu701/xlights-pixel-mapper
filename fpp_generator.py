@@ -1,7 +1,12 @@
-"""FPP (Falcon Player) and Kulp controller sequence/config generator.
+"""Universal FPP (Falcon Player) sequence, protocol, and channel output generator.
 
-Generates uncompressed FSEQ v2.0 binary sequences, Kulp/FPP channel output
-configs, and REST API payloads using only the Python standard library.
+Works with any hardware running FPP (Falcon Player):
+- BeagleBone / PocketBeagle capes (`co-bbbStrings.json`: `BBB48String` — Falcon, Kulp, Hanson, etc.)
+- Raspberry Pi pixel hats & direct GPIO (`co-pixelStrings.json`: `RPIWS281X`, `DPIPixels`)
+- FPP Network / Universe controllers (`co-universes.json`: `DDP`, `E1.31` / sACN)
+
+Generates uncompressed FSEQ v2.0 binary sequences, DDP / E1.31 UDP packets, and FPP
+channel output JSON configs using only the Python standard library.
 """
 
 from __future__ import annotations
@@ -271,7 +276,7 @@ def stream_ddp_frames(
     port: int = DDP_PORT,
     start_channel: int = 1,
 ) -> int:
-    """Stream a sequence of RGB frames to a Kulp/FPP controller via UDP DDP (port 4048).
+    """Stream a sequence of RGB frames to an FPP controller via UDP DDP (port 4048).
 
     Returns total number of UDP packets sent.
     """
@@ -291,12 +296,82 @@ def stream_ddp_frames(
     return sent
 
 
-def generate_kulp_outputs_json(
+def build_e131_frame_packets(
+    frame: Sequence[RGB],
+    start_universe: int = 1,
+    sequence_num: int = 1,
+    pixels_per_universe: int = 170,
+    source_name: str = "xLightsPixelMapper",
+) -> List[bytes]:
+    """Split a full RGB frame into 510-channel (170-pixel) ANSI E1.31 sACN universe packets."""
+    if pixels_per_universe <= 0 or pixels_per_universe > 170:
+        raise ValueError("pixels_per_universe must be in 1..170 (max 510 DMX channels)")
+
+    if not frame:
+        return [
+            build_e131_sacn_packet(
+                dmx_channels=b"",
+                universe=start_universe,
+                sequence_num=sequence_num,
+                source_name=source_name,
+            )
+        ]
+
+    packets: List[bytes] = []
+    total_px = len(frame)
+    univ = start_universe
+    for px_offset in range(0, total_px, pixels_per_universe):
+        chunk_px = frame[px_offset : px_offset + pixels_per_universe]
+        raw = bytearray()
+        for r, g, b in chunk_px:
+            raw.extend((r & 0xFF, g & 0xFF, b & 0xFF))
+        packets.append(
+            build_e131_sacn_packet(
+                dmx_channels=bytes(raw),
+                universe=univ,
+                sequence_num=sequence_num,
+                source_name=source_name,
+            )
+        )
+        univ += 1
+    return packets
+
+
+def stream_e131_frames(
+    host: str,
+    frames: Sequence[Sequence[RGB]],
+    port: int = E131_PORT,
+    start_universe: int = 1,
+    pixels_per_universe: int = 170,
+    dry_run: bool = False,
+) -> int:
+    """Stream a sequence of RGB frames to an FPP / E1.31 controller via UDP sACN (port 5568).
+
+    Returns total number of UDP packets sent.
+    """
+    sent = 0
+    seq = 1
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:
+        for frame in frames:
+            packets = build_e131_frame_packets(
+                frame=frame,
+                start_universe=start_universe,
+                sequence_num=seq,
+                pixels_per_universe=pixels_per_universe,
+            )
+            for pkt in packets:
+                if not dry_run:
+                    sock.sendto(pkt, (host, port))
+                sent += 1
+            seq = (seq + 1) & 0xFF
+    return sent
+
+
+def _build_fpp_virtual_string_outputs(
     ports: Sequence[ControllerPortConfig],
-    board_type: str = "K8-B",
-) -> Dict[str, Any]:
-    """Generate FPP/Kulp BBB Strings `co-bbbStrings.json` configuration payload."""
-    outputs = []
+) -> List[Dict[str, Any]]:
+    """Build standard FPP `outputs` array with `virtualStrings` (shared by BBB and Pi string outputs)."""
+    outputs: List[Dict[str, Any]] = []
     for p in ports:
         outputs.append(
             {
@@ -317,18 +392,175 @@ def generate_kulp_outputs_json(
                 ],
             }
         )
+    return outputs
+
+
+def generate_fpp_bbb_strings_json(
+    ports: Sequence[ControllerPortConfig],
+    sub_type: str = "K16A-B",
+    output_type: str = "BBB48String",
+) -> Dict[str, Any]:
+    """Generate FPP BeagleBone / PocketBeagle `co-bbbStrings.json` configuration payload.
+
+    Works with any BBB/PB cape supported by FPP (Falcon F8-B/F16-B/F32-B, Kulp, Hanson, etc.).
+    """
     return {
         "channelOutputs": [
             {
-                "type": "BBB48String",
-                "subType": board_type,
+                "type": output_type,
+                "subType": sub_type,
                 "enabled": 1,
                 "startChannel": min(p.start_channel for p in ports) if ports else 1,
                 "channelCount": sum(p.channel_count for p in ports),
-                "outputs": outputs,
+                "outputs": _build_fpp_virtual_string_outputs(ports),
             }
         ]
     }
+
+
+def generate_fpp_pi_pixel_strings_json(
+    ports: Sequence[ControllerPortConfig],
+    driver_type: str = "RPIWS281X",
+    sub_type: str = "PiHat",
+) -> Dict[str, Any]:
+    """Generate FPP Raspberry Pi `co-pixelStrings.json` configuration payload.
+
+    Supports both `RPIWS281X` (2-port PiHat / Falcon PiCap / Hanson RPI-28D+) and
+    `DPIPixels` (up to 24-port Raspberry Pi DPI pixel capes).
+    """
+    norm_driver = "DPIPixels" if driver_type.lower() in ("dpipixels", "dpi") else "RPIWS281X"
+    return {
+        "channelOutputs": [
+            {
+                "type": norm_driver,
+                "subType": sub_type,
+                "enabled": 1,
+                "startChannel": min(p.start_channel for p in ports) if ports else 1,
+                "channelCount": sum(p.channel_count for p in ports),
+                "outputs": _build_fpp_virtual_string_outputs(ports),
+            }
+        ]
+    }
+
+
+def generate_fpp_universes_json(
+    ports: Sequence[ControllerPortConfig],
+    protocol: str = "DDP",
+    unicast_address: str = "192.168.1.50",
+    universe_size: int = 510,
+) -> Dict[str, Any]:
+    """Generate FPP `co-universes.json` network channel output payload for DDP or E1.31 controllers.
+
+    In FPP `co-universes.json`:
+    - `type: 4` = DDP (one entry per logical output/controller or port range)
+    - `type: 1` = Unicast E1.31 sACN (`universeCount` universes of `universe_size` channels)
+    - `type: 0` = Multicast E1.31 sACN
+    """
+    proto_norm = protocol.strip().upper().replace(".", "")
+    is_ddp = proto_norm == "DDP"
+    universes: List[Dict[str, Any]] = []
+    cur_univ_id = 1
+
+    for p in ports:
+        if is_ddp:
+            universes.append(
+                {
+                    "active": 1,
+                    "description": p.model_name,
+                    "id": p.port,
+                    "startChannel": p.start_channel,
+                    "channelCount": p.channel_count,
+                    "universeCount": 1,
+                    "size": p.channel_count,
+                    "type": 4,  # FPP DDP output type
+                    "protocol": "DDP",
+                    "address": unicast_address,
+                    "priority": 0,
+                    "deDuplicate": 0,
+                }
+            )
+        else:
+            u_size = max(1, min(512, int(universe_size)))
+            u_count = max(1, (p.channel_count + u_size - 1) // u_size)
+            universes.append(
+                {
+                    "active": 1,
+                    "description": p.model_name,
+                    "id": cur_univ_id,
+                    "startChannel": p.start_channel,
+                    "channelCount": p.channel_count,
+                    "universeCount": u_count,
+                    "size": u_size,
+                    "type": 1 if unicast_address else 0,  # 1=Unicast E1.31, 0=Multicast E1.31
+                    "protocol": "E1.31",
+                    "address": unicast_address,
+                    "priority": 100,
+                    "deDuplicate": 0,
+                }
+            )
+            cur_univ_id += u_count
+
+    return {
+        "channelOutputs": [
+            {
+                "type": "universes",
+                "enabled": 1,
+                "startChannel": min(p.start_channel for p in ports) if ports else 1,
+                "channelCount": sum(p.channel_count for p in ports),
+                "universes": universes,
+            }
+        ]
+    }
+
+
+def generate_fpp_outputs_json(
+    ports: Sequence[ControllerPortConfig],
+    target_type: str = "bbb",
+    sub_type: str = "K16A-B",
+    unicast_address: str = "192.168.1.50",
+    universe_size: int = 510,
+) -> Dict[str, Any]:
+    """Universal FPP output config generator dispatching across all FPP output architectures:
+    - `target_type="bbb"` -> `co-bbbStrings.json` (`BBB48String`)
+    - `target_type="pi"` / `"rpiws281x"` -> `co-pixelStrings.json` (`RPIWS281X`)
+    - `target_type="dpipixels"` / `"dpi"` -> `co-pixelStrings.json` (`DPIPixels`)
+    - `target_type="ddp"` -> `co-universes.json` (DDP network output)
+    - `target_type="e131"` / `"e1.31"` / `"universes"` -> `co-universes.json` (E1.31 sACN output)
+    """
+    t = target_type.strip().lower()
+    if t in ("pi", "rpi", "rpiws281x", "pihat", "picap"):
+        effective_sub = "PiHat" if sub_type == "K16A-B" else sub_type
+        return generate_fpp_pi_pixel_strings_json(
+            ports=ports, driver_type="RPIWS281X", sub_type=effective_sub
+        )
+    if t in ("dpipixels", "dpi"):
+        effective_sub = "DPIPixels-24" if sub_type == "K16A-B" else sub_type
+        return generate_fpp_pi_pixel_strings_json(
+            ports=ports, driver_type="DPIPixels", sub_type=effective_sub
+        )
+    if t in ("ddp",):
+        return generate_fpp_universes_json(
+            ports=ports,
+            protocol="DDP",
+            unicast_address=unicast_address,
+            universe_size=universe_size,
+        )
+    if t in ("e131", "e1.31", "sacn", "universes"):
+        return generate_fpp_universes_json(
+            ports=ports,
+            protocol="E1.31",
+            unicast_address=unicast_address,
+            universe_size=universe_size,
+        )
+    return generate_fpp_bbb_strings_json(ports=ports, sub_type=sub_type)
+
+
+def generate_kulp_outputs_json(
+    ports: Sequence[ControllerPortConfig],
+    board_type: str = "K8-B",
+) -> Dict[str, Any]:
+    """Backward-compatible alias for `generate_fpp_bbb_strings_json`."""
+    return generate_fpp_bbb_strings_json(ports=ports, sub_type=board_type)
 
 
 def generate_fpp_playlist_json(
@@ -353,15 +585,18 @@ def generate_fpp_playlist_json(
     }
 
 
-def generate_discovery_all_ports_config(
+def generate_fpp_discovery_all_ports_config(
     num_ports: int = 16,
     max_pixels_per_port: int = 1600,
-    board_type: str = "K16A-B",
+    target_type: str = "bbb",
+    sub_type: str = "K16A-B",
     brightness: int = 30,
     color_order: str = "RGB",
+    unicast_address: str = "192.168.1.50",
 ) -> Dict[str, Any]:
-    """Generate a temporary 'light up everything' Kulp `co-bbbStrings.json` config.
+    """Generate a temporary 'light up everything' FPP channel output configuration.
 
+    Works across all FPP output types (`bbb`, `pi` / `rpiws281x`, `dpipixels`, `ddp`, `e131`).
     Maps every port `1..num_ports` sequentially to `max_pixels_per_port` pixels
     (channels `1 .. num_ports * max_pixels_per_port * 3`) so the user can plug pixels
     into any port without pre-configuring xLights or FPP.
@@ -385,7 +620,31 @@ def generate_discovery_all_ports_config(
         ports.append(p_cfg)
         cur_channel += p_cfg.channel_count
 
-    return generate_kulp_outputs_json(ports=ports, board_type=board_type)
+    return generate_fpp_outputs_json(
+        ports=ports,
+        target_type=target_type,
+        sub_type=sub_type,
+        unicast_address=unicast_address,
+    )
+
+
+def generate_discovery_all_ports_config(
+    num_ports: int = 16,
+    max_pixels_per_port: int = 1600,
+    board_type: str = "K16A-B",
+    brightness: int = 30,
+    color_order: str = "RGB",
+    target_type: str = "bbb",
+) -> Dict[str, Any]:
+    """Backward-compatible wrapper for `generate_fpp_discovery_all_ports_config`."""
+    return generate_fpp_discovery_all_ports_config(
+        num_ports=num_ports,
+        max_pixels_per_port=max_pixels_per_port,
+        target_type=target_type,
+        sub_type=board_type,
+        brightness=brightness,
+        color_order=color_order,
+    )
 
 
 def build_discovery_all_ports_frames(
@@ -484,13 +743,17 @@ def stream_discovery_all_ports_ddp(
     return summary
 
 
-def build_discovered_kulp_config_from_solve(
+def build_discovered_fpp_config_from_solve(
     discovered_observations: Sequence[Any],
-    board_type: str = "K16A-B",
+    target_type: str = "bbb",
+    sub_type: str = "K16A-B",
+    board_type: Optional[str] = None,
     base_start_channel: int = 1,
     model_prefix: str = "DiscoveredModel",
+    unicast_address: str = "192.168.1.50",
 ) -> Dict[str, Any]:
-    """Automatically build exact trimmed Kulp `co-bbbStrings.json` and `.xmodel` port/channel bindings
+    """Automatically build exact trimmed FPP channel output configs (`co-bbbStrings.json`,
+    `co-pixelStrings.json`, or `co-universes.json`) and `.xmodel` port/channel bindings
     from camera-decoded `(controller_id, port_id, pixel_id)` observations.
 
     Accepts either:
@@ -498,10 +761,13 @@ def build_discovered_kulp_config_from_solve(
     - dicts with `controller_id`, `port_id`, and `pixel_id` (or `max_pixel_id` / `pixel_count`).
 
     Returns a dictionary containing:
-    - `controllers`: mapping of `controller_id` -> `{kulp_config, ports, xmodel_bindings}`
-    - `kulp_config`: the primary controller's `co-bbbStrings.json` dict
+    - `controllers`: mapping of `controller_id` -> `{fpp_config, kulp_config, ports, xmodel_bindings}`
+    - `fpp_config`: the primary controller's FPP channel output JSON dict
+    - `kulp_config`: alias to `fpp_config` for backward compatibility
     - `xmodel_bindings`: list of `{controller_id, port_id, model_name, pixel_count, start_channel, end_channel, ControllerPort, StartChannel}`
     """
+    effective_sub_type = board_type if board_type is not None else sub_type
+
     # Track highest 0-based pixel_id observed on each (controller_id, port_id)
     max_pixel_by_ctrl_port: Dict[Tuple[int, int], int] = {}
     model_name_overrides: Dict[Tuple[int, int], str] = {}
@@ -565,23 +831,52 @@ def build_discovered_kulp_config_from_solve(
             all_bindings.append(binding)
             cur_channel += p_cfg.channel_count
 
-        kulp_json = generate_kulp_outputs_json(ports=port_configs, board_type=board_type)
+        fpp_json = generate_fpp_outputs_json(
+            ports=port_configs,
+            target_type=target_type,
+            sub_type=effective_sub_type,
+            unicast_address=unicast_address,
+        )
         controllers_out[cid] = {
             "controller_id": cid,
             "ports": port_configs,
-            "kulp_config": kulp_json,
+            "fpp_config": fpp_json,
+            "kulp_config": fpp_json,
             "xmodel_bindings": ctrl_bindings,
         }
 
     first_cid = all_cids[0] if all_cids else 1
-    primary_kulp = (
-        controllers_out[first_cid]["kulp_config"]
+    primary_fpp = (
+        controllers_out[first_cid]["fpp_config"]
         if first_cid in controllers_out
-        else generate_kulp_outputs_json([], board_type=board_type)
+        else generate_fpp_outputs_json(
+            [],
+            target_type=target_type,
+            sub_type=effective_sub_type,
+            unicast_address=unicast_address,
+        )
     )
 
     return {
+        "target_type": target_type,
         "controllers": controllers_out,
-        "kulp_config": primary_kulp,
+        "fpp_config": primary_fpp,
+        "kulp_config": primary_fpp,
         "xmodel_bindings": all_bindings,
     }
+
+
+def build_discovered_kulp_config_from_solve(
+    discovered_observations: Sequence[Any],
+    board_type: str = "K16A-B",
+    base_start_channel: int = 1,
+    model_prefix: str = "DiscoveredModel",
+) -> Dict[str, Any]:
+    """Backward-compatible alias for `build_discovered_fpp_config_from_solve`."""
+    return build_discovered_fpp_config_from_solve(
+        discovered_observations=discovered_observations,
+        target_type="bbb",
+        sub_type=board_type,
+        base_start_channel=base_start_channel,
+        model_prefix=model_prefix,
+    )

@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Web dropzone & browser-native HTML5 video frame extractor for xLights Pixel Mapper.
+"""Web dropzone & browser-native HTML5 video frame extractor for xLights + Universal FPP Pixel Mapper.
+
+Works with any hardware running FPP (Falcon Player):
+  - BeagleBone / PocketBeagle capes (`co-bbbStrings.json`: Falcon, Kulp, Hanson, etc.)
+  - Raspberry Pi pixel hats & direct GPIO (`co-pixelStrings.json`: `RPIWS281X`, `DPIPixels`)
+  - FPP Universe / Network controllers (`co-universes.json`: `DDP`, `E1.31` / sACN)
 
 Because phone videos (.mp4 / .mov / HEVC / H.264) are decoded natively by the
 browser's hardware <video> + <canvas> element, the page steps through the video
@@ -10,13 +15,12 @@ frame bundle to this Python server, which immediately runs:
      and demixes overlapping LEDs)
   2. `solve_cylinder_360` (reconstructs 360-degree cylinder coordinates, hidden null
      splices, back-hemisphere arcs, and 4-quadrant SubModels)
-  3. Writes `live_observations.json`, `live_discovered_kulp.json`, `LiveColumn.xmodel`,
-     and `LiveColumn.svg` to disk so the user and assistant can inspect/download them!
+  3. Writes `live_observations.json`, `live_discovered_fpp.json` (plus `live_discovered_kulp.json`),
+     `LiveColumn.xmodel`, and `LiveColumn.svg` to disk so the user can download them immediately!
 """
 
 from __future__ import annotations
 
-import base64
 import http.server
 import json
 import os
@@ -25,10 +29,11 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 from codebook import SixColorCodebookConfig
+from fpp_generator import build_discovered_fpp_config_from_solve
 from solver import solve_cylinder_360, solve_matrix_2d
 from video_extractor import RGBFrame, extract_observations_from_rgb_frames
-from visualizer import render_svg
-from xlights_exporter import export_xmodel_string
+from visualizer import render_svg_diagram
+from xlights_exporter import build_xmodel_xml
 
 OUT_DIR = Path("/home/node/.openclaw/workspace/apps/xlights-pixel-mapper/live_capture")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -38,7 +43,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xLights Pixel Mapper — Video Dropzone</title>
+<title>xLights Universal FPP Pixel Mapper — Video Dropzone</title>
 <style>
   :root { color-scheme: dark; }
   body {
@@ -91,7 +96,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
   }
   .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
   label { font-size: 0.9rem; color: #8b949e; }
-  input[type="number"], select {
+  input[type="number"], input[type="text"], select {
     background: #0d1117; color: #e6edf3; border: 1px solid #30363d;
     border-radius: 4px; padding: 6px 8px; width: 90px;
   }
@@ -102,14 +107,34 @@ HTML_PAGE = r"""<!DOCTYPE html>
 </style>
 </head>
 <body>
-  <h1>🎄 xLights Pixel Mapper — Column Video Dropzone</h1>
+  <h1>🎄 xLights + Universal FPP Pixel Mapper — Video Dropzone</h1>
   <div class="card">
     <div class="dropzone" onclick="document.getElementById('fileInput').click()">
       <input type="file" id="fileInput" accept="video/*" style="display:none" onchange="handleFile(this.files[0])">
-      <div style="font-size:1.1rem;font-weight:600;">Tap or Drag & Drop your Column Video (.mov / .mp4)</div>
+      <div style="font-size:1.1rem;font-weight:600;">Tap or Drag & Drop your Calibration Video (.mov / .mp4)</div>
       <div style="color:#8b949e;font-size:0.85rem;margin-top:6px;">
-        Extracts 30fps RGB frames directly in your browser & solves your 300-pixel xLights model on the server
+        Extracts 30fps RGB frames directly in your browser & solves your xLights model for any FPP controller (Pi, BBB/PB, DDP, E1.31)
       </div>
+    </div>
+
+    <div class="row">
+      <label>FPP Host / IP: <input type="text" id="fppHost" value="192.168.12.2" placeholder="fpp.local or IP" style="width:135px;"></label>
+      <label>Protocol:
+        <select id="fppProtocol" style="width:95px;">
+          <option value="ddp" selected>DDP</option>
+          <option value="e131">E1.31</option>
+        </select>
+      </label>
+      <label>FPP Output Type:
+        <select id="targetType" style="width:155px;">
+          <option value="bbb" selected>BBB Strings (Cape)</option>
+          <option value="pi">Pi Pixel Strings (WS281x)</option>
+          <option value="dpipixels">Pi DPIPixels</option>
+          <option value="ddp">FPP Universes (DDP)</option>
+          <option value="e131">FPP Universes (E1.31)</option>
+        </select>
+      </label>
+      <button class="btn-blue" onclick="triggerFlash()">⚡ Fire 5s Countdown + Flash on FPP</button>
     </div>
 
     <div class="row">
@@ -122,7 +147,6 @@ HTML_PAGE = r"""<!DOCTYPE html>
       </label>
       <label>White Threshold: <input type="number" id="whiteThresh" value="25"></label>
       <label>Scale Width: <input type="number" id="targetWidth" value="180"></label>
-      <button class="btn-blue" onclick="triggerFlash()">⚡ Fire 5s Countdown + Flash on 192.168.12.2</button>
     </div>
 
     <div class="progress"><div class="bar" id="progBar"></div></div>
@@ -135,7 +159,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
   </div>
 
   <div class="card" id="resultCard" style="display:none">
-    <h2 style="margin-top:0;font-size:1.2rem;color:#3fb950;">✅ Solved Model & Hardware Bindings</h2>
+    <h2 style="margin-top:0;font-size:1.2rem;color:#3fb950;">✅ Solved Model & FPP Hardware Bindings</h2>
     <div id="downloadLinks"></div>
     <div id="svgContainer" style="margin-top:14px;overflow-x:auto;"></div>
     <pre id="jsonSummary"></pre>
@@ -144,10 +168,12 @@ HTML_PAGE = r"""<!DOCTYPE html>
 <script>
 async function triggerFlash() {
   const st = document.getElementById('statusText');
-  st.textContent = "Firing 5-second Magenta countdown + 4.6s discovery sequence on 192.168.12.2...";
-  const res = await fetch('api/fire', {method: 'POST'});
+  const host = (document.getElementById('fppHost').value || '192.168.12.2').trim();
+  const proto = document.getElementById('fppProtocol').value || 'ddp';
+  st.textContent = `Firing 5-second Magenta countdown + 4.6s discovery sequence on ${host} (${proto.toUpperCase()})...`;
+  const res = await fetch(`api/fire?host=${encodeURIComponent(host)}&protocol=${encodeURIComponent(proto)}`, {method: 'POST'});
   const data = await res.json();
-  st.textContent = "Flash complete! Sent " + data.packets_sent + " DDP packets to 192.168.12.2.";
+  st.textContent = `Flash complete! Sent ${data.packets_sent} ${data.protocol || proto.toUpperCase()} packets to ${host} (${data.config_file || 'FPP'}).`;
 }
 
 async function handleFile(file) {
@@ -226,8 +252,9 @@ async function handleFile(file) {
   const numPixels = document.getElementById('numPixels').value || '300';
   const mode = document.getElementById('solveMode').value || 'cylinder_360';
   const whiteThresh = document.getElementById('whiteThresh').value || '25';
+  const targetType = document.getElementById('targetType').value || 'bbb';
 
-  const resp = await fetch(`api/solve_frames?num_pixels=${numPixels}&mode=${mode}&white_threshold=${whiteThresh}`, {
+  const resp = await fetch(`api/solve_frames?num_pixels=${numPixels}&mode=${mode}&white_threshold=${whiteThresh}&target_type=${encodeURIComponent(targetType)}`, {
     method: 'POST',
     headers: {'Content-Type': 'application/octet-stream'},
     body: combined
@@ -246,7 +273,7 @@ async function handleFile(file) {
   document.getElementById('resultCard').style.display = 'block';
   document.getElementById('downloadLinks').innerHTML = `
     <a class="btn" href="api/download/LiveColumn.xmodel" download="LiveColumn.xmodel">⬇️ Download LiveColumn.xmodel</a>
-    <a class="btn btn-blue" href="api/download/live_discovered_kulp.json" download="live_discovered_kulp.json">⬇️ Download Discovered Kulp Config (.json)</a>
+    <a class="btn btn-blue" href="api/download/live_discovered_fpp.json" download="live_discovered_fpp.json">⬇️ Download Discovered FPP Config (.json)</a>
     <a class="btn btn-blue" href="api/download/live_observations.json" download="live_observations.json">⬇️ Download Decoded Observations (.json)</a>
   `;
   document.getElementById('svgContainer').innerHTML = result.svg;
@@ -292,8 +319,11 @@ class DropzoneHandler(http.server.BaseHTTPRequestHandler):
         body = self.rfile.read(length) if length > 0 else b""
 
         if parsed.path == "/api/fire":
-            from fire_kulp8_discovery import stream_kulp_discovery
-            summary = stream_kulp_discovery(host="192.168.12.2", countdown_sec=5)
+            from fpp_discovery import stream_fpp_discovery
+            qs = parse_qs(parsed.query)
+            host = str(qs.get("host", ["192.168.12.2"])[0]).strip() or "192.168.12.2"
+            protocol = str(qs.get("protocol", ["ddp"])[0]).strip() or "ddp"
+            summary = stream_fpp_discovery(host=host, protocol=protocol, countdown_sec=5)
             out = json.dumps(summary).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
@@ -321,6 +351,7 @@ class DropzoneHandler(http.server.BaseHTTPRequestHandler):
                 num_pixels = int(qs.get("num_pixels", ["300"])[0])
                 mode = str(qs.get("mode", ["cylinder_360"])[0])
                 white_thresh = float(qs.get("white_threshold", ["25.0"])[0])
+                target_type = str(qs.get("target_type", ["bbb"])[0])
 
                 import struct
                 w, h, num_frames, fps = struct.unpack("<IIII", body[:16])
@@ -332,7 +363,7 @@ class DropzoneHandler(http.server.BaseHTTPRequestHandler):
                 ]
 
                 cfg = SixColorCodebookConfig(
-                    num_pixels=num_pixels,
+                    num_pixels=max(num_pixels, 1600),
                     include_controller_port_header=True,
                 )
                 ext = extract_observations_from_rgb_frames(
@@ -342,30 +373,33 @@ class DropzoneHandler(http.server.BaseHTTPRequestHandler):
                     white_threshold=white_thresh,
                 )
 
-                # Save raw extracted observations + discovered Kulp config
+                discovered_fpp = build_discovered_fpp_config_from_solve(
+                    discovered_observations=[r.to_dict() for r in ext.records],
+                    target_type=target_type,
+                )
+                serializable_fpp = {
+                    "target_type": target_type,
+                    "fpp_config": discovered_fpp["fpp_config"],
+                    "kulp_config": discovered_fpp["kulp_config"],
+                    "xmodel_bindings": discovered_fpp["xmodel_bindings"],
+                }
+
+                # Save raw extracted observations + discovered FPP config
                 obs_payload = {
                     "t_zero_frame": ext.t_zero_frame,
                     "fps": ext.fps,
                     "width": w,
                     "height": h,
-                    "candidate_spots_count": len(ext.candidate_spots),
-                    "decoded_spots_count": len(ext.decoded_records),
-                    "observations": [
-                        {
-                            "pixel_id": r.pixel_id,
-                            "controller_id": r.controller_id,
-                            "port_id": r.port_id,
-                            "u": r.u,
-                            "v": r.v,
-                            "confidence": r.confidence,
-                            "is_demixed": r.is_demixed,
-                        }
-                        for r in ext.decoded_records
-                    ],
+                    "candidate_spots_count": len(ext.spots),
+                    "decoded_spots_count": len(ext.records),
+                    "observations": [r.to_dict() for r in ext.records],
                 }
                 (OUT_DIR / "live_observations.json").write_text(json.dumps(obs_payload, indent=2), encoding="utf-8")
+                (OUT_DIR / "live_discovered_fpp.json").write_text(
+                    json.dumps(serializable_fpp, indent=2), encoding="utf-8"
+                )
                 (OUT_DIR / "live_discovered_kulp.json").write_text(
-                    json.dumps(ext.discovered_kulp_config, indent=2), encoding="utf-8"
+                    json.dumps(serializable_fpp, indent=2), encoding="utf-8"
                 )
 
                 # Run 360 cylinder or 2D matrix solver even if very few or 0 spots decoded
@@ -379,8 +413,8 @@ class DropzoneHandler(http.server.BaseHTTPRequestHandler):
                 else:
                     solved = solve_matrix_2d(obs_2d, num_pixels=num_pixels)
 
-                xmodel_str = export_xmodel_string(solved, model_name="LiveColumn")
-                svg_str = render_svg(solved, title="Live Column 360 Pixel Map")
+                xmodel_str = build_xmodel_xml(solved, model_name="LiveColumn")
+                svg_str = render_svg_diagram(solved, title="Live Column 360 Pixel Map")
 
                 (OUT_DIR / "LiveColumn.xmodel").write_text(xmodel_str, encoding="utf-8")
                 (OUT_DIR / "LiveColumn.svg").write_text(svg_str, encoding="utf-8")
@@ -388,16 +422,17 @@ class DropzoneHandler(http.server.BaseHTTPRequestHandler):
                 resp_obj = {
                     "ok": True,
                     "t_zero_frame": ext.t_zero_frame,
-                    "decoded_count": len(ext.decoded_records),
+                    "decoded_count": len(ext.records),
                     "svg": svg_str,
                     "summary": {
                         "video_frames_analyzed": num_frames,
                         "resolution": f"{w}x{h} @ {fps}fps",
                         "t_zero_sync_frame": ext.t_zero_frame,
                         "t_zero_sync_seconds": round(ext.t_zero_frame / max(1, fps), 2),
-                        "candidate_led_spots_found": len(ext.candidate_spots),
-                        "decoded_pixels_count": len(ext.decoded_records),
-                        "discovered_ports": ext.discovered_kulp_config.get("modelBindings", []),
+                        "candidate_led_spots_found": len(ext.spots),
+                        "decoded_pixels_count": len(ext.records),
+                        "fpp_target_type": target_type,
+                        "discovered_ports": discovered_fpp["xmodel_bindings"],
                         "sample_decoded_pixels": obs_payload["observations"][:15],
                     },
                 }
